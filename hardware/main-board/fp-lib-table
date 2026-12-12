@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "easyeda2kicad")(type "KiCad")(uri "${KIPRJMOD}/../libraries/easyeda2kicad/easyeda2kicad.pretty")(options "")(descr "LSM6DSV16X footprint"))
+  (lib (name "Seeed_Studio_XIAO_Series")(type "KiCad")(uri "${KIPRJMOD}/../libraries/Seeed_XIAO/Seeed_Studio_XIAO_Series.pretty")(options "")(descr "Seeed Studio XIAO modules"))
+)
