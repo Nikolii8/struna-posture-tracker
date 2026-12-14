@@ -1,6 +1,11 @@
-# LSM6DSV16X IMU KiCad library
+# Component KiCad library (easyeda2kicad)
 
-Symbol, footprint and 3D model for the STMicroelectronics LSM6DSV16X 6-axis IMU (3-axis accelerometer + 3-axis gyroscope). The sensor is used on both boards: one on the main board (upper back) and one on the satellite board (sacrum).
+Symbols, footprints and 3D models generated from the LCSC/EasyEDA library:
+
+- **LSM6DSV16X** – 6-axis IMU (accelerometer + gyroscope), on both boards
+- **FDC2214** (C195017) – capacitance-to-digital converter for the stretch sensor
+- **DRV2605L** (C527464) – haptic driver for the LRA vibration motor
+- **W25Q512JV** (C7389628) – 64 MB SPI flash for sport-mode recordings
 
 - `easyeda2kicad.kicad_sym` – symbol `LSM6DSV16XTR`
 - `easyeda2kicad.pretty/` – footprint `LGA-14_L3.0-W2.5-P0.50-BR` (LGA-14, 2.5 × 3.0 mm, 0.5 mm pitch)
