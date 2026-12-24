@@ -2890,10 +2890,343 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:L"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "L"
+				(at -1.27 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "L"
+				(at 1.905 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Inductor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "inductor choke coil reactor magnetic"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "L_0_1"
+				(arc
+					(start 0 2.54)
+					(mid 0.6323 1.905)
+					(end 0 1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 1.27)
+					(mid 0.6323 0.635)
+					(end 0 0)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 0)
+					(mid 0.6323 -0.635)
+					(end 0 -1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -1.27)
+					(mid 0.6323 -1.905)
+					(end 0 -2.54)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "L_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector_Generic:Conn_01x03"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x03"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x03_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
-		(at 25.4 120.65 0)
+		(at 25.4 130.81 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -2903,14 +3236,6 @@
 		(fields_autoplaced yes)
 		(uuid "2052e01f-e156-44c9-a087-182a7a22fed3")
 		(property "Reference" "J2"
-			(at 25.4 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x02"
 			(at 25.4 127 0)
 			(effects
 				(font
@@ -2918,8 +3243,16 @@
 				)
 			)
 		)
+		(property "Value" "Conn_01x02"
+			(at 25.4 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Footprint" "Connector_JST:JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal"
-			(at 25.4 120.65 0)
+			(at 25.4 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2928,7 +3261,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 25.4 120.65 0)
+			(at 25.4 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2937,7 +3270,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 25.4 120.65 0)
+			(at 25.4 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2962,7 +3295,7 @@
 	)
 	(symbol
 		(lib_id "easyeda2kicad:DRV2605LDGSR")
-		(at 250.19 121.92 0)
+		(at 252.73 132.08 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2971,7 +3304,7 @@
 		(fields_autoplaced yes)
 		(uuid "568efb3c-14f4-492a-b673-c4616b7271b3")
 		(property "Reference" "U4"
-			(at 250.19 111.76 0)
+			(at 252.73 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2979,7 +3312,7 @@
 			)
 		)
 		(property "Value" "DRV2605LDGSR"
-			(at 250.19 132.08 0)
+			(at 252.73 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2987,7 +3320,7 @@
 			)
 		)
 		(property "Footprint" "easyeda2kicad:VSSOP-10_L3.0-W3.0-P0.50-LS4.9-BL"
-			(at 250.19 121.92 0)
+			(at 252.73 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2996,7 +3329,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/Motor-Drivers_Texas-Instruments-Texas-Instruments-DRV2605LDGSR_C527464.html"
-			(at 250.19 121.92 0)
+			(at 252.73 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3005,7 +3338,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 250.19 121.92 0)
+			(at 252.73 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3014,7 +3347,7 @@
 			)
 		)
 		(property "Manufacturer" "TI(德州仪器)"
-			(at 250.19 121.92 0)
+			(at 252.73 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3023,7 +3356,7 @@
 			)
 		)
 		(property "MPN" "DRV2605LDGSR"
-			(at 250.19 121.92 0)
+			(at 252.73 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3032,7 +3365,7 @@
 			)
 		)
 		(property "LCSC Part" "C527464"
-			(at 250.19 121.92 0)
+			(at 252.73 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3081,7 +3414,7 @@
 	)
 	(symbol
 		(lib_id "easyeda2kicad:LSM6DSV16XTR")
-		(at 219.71 53.34 0)
+		(at 213.36 58.42 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3090,7 +3423,7 @@
 		(fields_autoplaced yes)
 		(uuid "5fd1eff7-09c6-485a-bfdb-2f1876eb623b")
 		(property "Reference" "U2"
-			(at 219.71 40.64 0)
+			(at 213.36 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3098,7 +3431,7 @@
 			)
 		)
 		(property "Value" "LSM6DSV16XTR"
-			(at 219.71 66.04 0)
+			(at 213.36 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3106,7 +3439,7 @@
 			)
 		)
 		(property "Footprint" "easyeda2kicad:LGA-14_L3.0-W2.5-P0.50-BR"
-			(at 219.71 53.34 0)
+			(at 213.36 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3115,7 +3448,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C5267406.pdf"
-			(at 219.71 53.34 0)
+			(at 213.36 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3124,7 +3457,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 219.71 53.34 0)
+			(at 213.36 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3133,7 +3466,7 @@
 			)
 		)
 		(property "Manufacturer" "ST(意法半导体)"
-			(at 219.71 53.34 0)
+			(at 213.36 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3142,7 +3475,7 @@
 			)
 		)
 		(property "MPN" "LSM6DSV16XTR"
-			(at 219.71 53.34 0)
+			(at 213.36 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3151,7 +3484,7 @@
 			)
 		)
 		(property "LCSC Part" "C5267406"
-			(at 219.71 53.34 0)
+			(at 213.36 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3212,7 +3545,8 @@
 	)
 	(symbol
 		(lib_id "easyeda2kicad:FDC2214QRGHRQ1")
-		(at 182.88 121.92 0)
+		(at 189.23 132.08 0)
+		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3221,7 +3555,7 @@
 		(fields_autoplaced yes)
 		(uuid "85232eca-a6e5-4e36-840d-b524dad752c3")
 		(property "Reference" "U3"
-			(at 182.88 106.68 0)
+			(at 189.23 116.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3229,7 +3563,7 @@
 			)
 		)
 		(property "Value" "FDC2214QRGHRQ1"
-			(at 182.88 137.16 0)
+			(at 189.23 147.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3237,7 +3571,7 @@
 			)
 		)
 		(property "Footprint" "easyeda2kicad:QFN-16_L4.0-W4.0-P0.50-BL-EP"
-			(at 182.88 121.92 0)
+			(at 189.23 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3246,7 +3580,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/Others_Texas-Instruments_FDC2214QRGHRQ1_Texas-Instruments-TI-FDC2214QRGHRQ1_C195017.html"
-			(at 182.88 121.92 0)
+			(at 189.23 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3255,7 +3589,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 182.88 121.92 0)
+			(at 189.23 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3264,7 +3598,7 @@
 			)
 		)
 		(property "Manufacturer" "TI(德州仪器)"
-			(at 182.88 121.92 0)
+			(at 189.23 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3273,7 +3607,7 @@
 			)
 		)
 		(property "MPN" "FDC2214QRGHRQ1"
-			(at 182.88 121.92 0)
+			(at 189.23 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3282,7 +3616,7 @@
 			)
 		)
 		(property "LCSC Part" "C195017"
-			(at 182.88 121.92 0)
+			(at 189.23 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3352,7 +3686,7 @@
 	)
 	(symbol
 		(lib_id "Seeed_Studio_XIAO_Series:XIAO-nRF52840-SMD")
-		(at 104.14 60.96 0)
+		(at 106.68 66.04 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3361,7 +3695,7 @@
 		(fields_autoplaced yes)
 		(uuid "d1dbefcd-bef7-466a-9ad8-b0fa450b6ec3")
 		(property "Reference" "U1"
-			(at 104.14 31.75 0)
+			(at 106.68 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3369,7 +3703,7 @@
 			)
 		)
 		(property "Value" "XIAO-nRF52840-SMD"
-			(at 118.11 73.66 0)
+			(at 120.65 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3377,7 +3711,7 @@
 			)
 		)
 		(property "Footprint" "Seeed_Studio_XIAO_Series:XIAO-nRF52840-SMD"
-			(at 104.14 60.96 0)
+			(at 106.68 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3386,7 +3720,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 104.14 60.96 0)
+			(at 106.68 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3395,7 +3729,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 104.14 60.96 0)
+			(at 106.68 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3480,7 +3814,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x05")
-		(at 25.4 53.34 0)
+		(at 25.4 58.42 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3490,7 +3824,7 @@
 		(fields_autoplaced yes)
 		(uuid "f0f0f86d-dd98-4d2b-8c79-80be2677206f")
 		(property "Reference" "J1"
-			(at 25.4 44.45 0)
+			(at 25.4 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3498,7 +3832,7 @@
 			)
 		)
 		(property "Value" "Conn_01x05"
-			(at 25.4 62.23 0)
+			(at 25.4 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3506,7 +3840,7 @@
 			)
 		)
 		(property "Footprint" "Connector_JST:JST_SH_SM05B-SRSS-TB_1x05-1MP_P1.00mm_Horizontal"
-			(at 25.4 53.34 0)
+			(at 25.4 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3515,7 +3849,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 25.4 53.34 0)
+			(at 25.4 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3524,7 +3858,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 25.4 53.34 0)
+			(at 25.4 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3558,7 +3892,7 @@
 	)
 	(symbol
 		(lib_id "easyeda2kicad:W25Q512JVEIQTR")
-		(at 104.14 120.65 0)
+		(at 106.68 130.81 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3567,7 +3901,7 @@
 		(fields_autoplaced yes)
 		(uuid "f22053bf-f6ad-4e14-8d3a-c5e1ce6a010f")
 		(property "Reference" "U5"
-			(at 104.14 110.49 0)
+			(at 106.68 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3575,7 +3909,7 @@
 			)
 		)
 		(property "Value" "W25Q512JVEIQ TR"
-			(at 104.14 130.81 0)
+			(at 106.68 140.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3583,7 +3917,7 @@
 			)
 		)
 		(property "Footprint" "easyeda2kicad:WSON-8_L8.0-W6.0-P1.27-TL-EP"
-			(at 104.14 120.65 0)
+			(at 106.68 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3592,7 +3926,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C7389628.pdf"
-			(at 104.14 120.65 0)
+			(at 106.68 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3601,7 +3935,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 104.14 120.65 0)
+			(at 106.68 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3610,7 +3944,7 @@
 			)
 		)
 		(property "Manufacturer" "Winbond(华邦)"
-			(at 104.14 120.65 0)
+			(at 106.68 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3619,7 +3953,7 @@
 			)
 		)
 		(property "MPN" "W25Q512JVEIQ"
-			(at 104.14 120.65 0)
+			(at 106.68 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3628,7 +3962,7 @@
 			)
 		)
 		(property "LCSC Part" "C7389628"
-			(at 104.14 120.65 0)
+			(at 106.68 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3673,8 +4007,8 @@
 		)
 	)
 	(rectangle
-		(start 12.7 20.32)
-		(end 53.34 91.44)
+		(start 12.7 15.24)
+		(end 48.26 88.9)
 		(stroke
 			(width 0)
 			(type dash)
@@ -3682,11 +4016,11 @@
 		(fill
 			(type none)
 		)
-		(uuid "b4ecafb5-2f0b-4341-a455-6596ef5531cc")
+		(uuid "7feb98d3-f59e-4f97-9a23-5058adef73c2")
 	)
 	(text "Конектор към сателита"
 		(exclude_from_sim no)
-		(at 13.97 24.13 0)
+		(at 13.97 19.05 0)
 		(effects
 			(font
 				(size 1.778 1.778)
@@ -3695,11 +4029,11 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "c1658517-5c02-4b76-89ee-c7037494d59b")
+		(uuid "8629fb90-69ad-46ec-b0b3-098bc2788577")
 	)
 	(rectangle
-		(start 58.42 20.32)
-		(end 149.86 91.44)
+		(start 53.34 15.24)
+		(end 160.02 88.9)
 		(stroke
 			(width 0)
 			(type dash)
@@ -3707,11 +4041,11 @@
 		(fill
 			(type none)
 		)
-		(uuid "a2c61185-4568-4412-954f-bfe47bd3b0d0")
+		(uuid "f6eb85e2-d1c9-4cef-90f5-fb885acac5d1")
 	)
 	(text "Микроконтролер XIAO nRF52840"
 		(exclude_from_sim no)
-		(at 59.69 24.13 0)
+		(at 54.61 19.05 0)
 		(effects
 			(font
 				(size 1.778 1.778)
@@ -3720,11 +4054,11 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "47cd14aa-755b-4332-93b6-33511a9b38e2")
+		(uuid "e830b3ce-aa4a-4de3-a254-07d337bff58a")
 	)
 	(rectangle
-		(start 154.94 20.32)
-		(end 284.48 91.44)
+		(start 165.1 15.24)
+		(end 284.48 88.9)
 		(stroke
 			(width 0)
 			(type dash)
@@ -3732,11 +4066,11 @@
 		(fill
 			(type none)
 		)
-		(uuid "0fdc1fa8-b5b1-48fa-bde8-80a3f0d201f3")
+		(uuid "d9b0063b-b697-4101-9621-91c9b63dcf41")
 	)
 	(text "IMU – основна платка (I2C, адрес 0x6B)"
 		(exclude_from_sim no)
-		(at 156.21 24.13 0)
+		(at 166.37 19.05 0)
 		(effects
 			(font
 				(size 1.778 1.778)
@@ -3745,11 +4079,11 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "8091315c-c6dc-4ede-9cfe-f1be6628971d")
+		(uuid "f97411c7-e589-4a15-825c-132bf4c7ec83")
 	)
 	(rectangle
-		(start 12.7 96.52)
-		(end 53.34 162.56)
+		(start 12.7 99.06)
+		(end 48.26 163.83)
 		(stroke
 			(width 0)
 			(type dash)
@@ -3757,11 +4091,11 @@
 		(fill
 			(type none)
 		)
-		(uuid "d2c6d3a8-e6be-4212-90e3-04b5970ad8fc")
+		(uuid "ab6e8baa-d459-41ee-8f48-a2cb4ad038f9")
 	)
 	(text "Захранване (батерия)"
 		(exclude_from_sim no)
-		(at 13.97 100.33 0)
+		(at 13.97 102.87 0)
 		(effects
 			(font
 				(size 1.778 1.778)
@@ -3770,11 +4104,11 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "ada84100-f061-47b3-9408-54cc5b0a792d")
+		(uuid "f30170f0-2c3e-4048-95da-efaf89566043")
 	)
 	(rectangle
-		(start 58.42 96.52)
-		(end 149.86 162.56)
+		(start 53.34 99.06)
+		(end 160.02 163.83)
 		(stroke
 			(width 0)
 			(type dash)
@@ -3782,11 +4116,11 @@
 		(fill
 			(type none)
 		)
-		(uuid "21ad1f61-527f-4440-815a-d8a2b91d8936")
+		(uuid "61937e3b-ea9c-424b-80ca-5d5a096e3dab")
 	)
 	(text "Външна памет (SPI)"
 		(exclude_from_sim no)
-		(at 59.69 100.33 0)
+		(at 54.61 102.87 0)
 		(effects
 			(font
 				(size 1.778 1.778)
@@ -3795,11 +4129,11 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "815b81b9-b37e-48ba-8234-6798ad25349f")
+		(uuid "397f0d05-ff01-465f-af52-3bc9e7bae7f7")
 	)
 	(rectangle
-		(start 154.94 96.52)
-		(end 210.82 162.56)
+		(start 165.1 99.06)
+		(end 212.09 163.83)
 		(stroke
 			(width 0)
 			(type dash)
@@ -3807,11 +4141,11 @@
 		(fill
 			(type none)
 		)
-		(uuid "b7b1cf3d-df36-4d70-93e1-2434a5205dad")
+		(uuid "832c72ad-1053-47d3-8141-de5384a07d68")
 	)
 	(text "Сензор за разтягане (FDC2214)"
 		(exclude_from_sim no)
-		(at 156.21 100.33 0)
+		(at 166.37 102.87 0)
 		(effects
 			(font
 				(size 1.778 1.778)
@@ -3820,11 +4154,11 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "f3ef8f24-8f74-4503-bf9b-58c7025eb4f9")
+		(uuid "091180e5-c939-4885-b63e-47c1ff522b3d")
 	)
 	(rectangle
-		(start 215.9 96.52)
-		(end 284.48 162.56)
+		(start 226.06 99.06)
+		(end 284.48 163.83)
 		(stroke
 			(width 0)
 			(type dash)
@@ -3832,11 +4166,11 @@
 		(fill
 			(type none)
 		)
-		(uuid "061ef33a-c4f1-47af-846e-5263964557bf")
+		(uuid "8d64497a-8740-4f78-9d54-b58677fd1217")
 	)
 	(text "Вибромотор (DRV2605L, I2C адрес 0x5A)"
 		(exclude_from_sim no)
-		(at 217.17 100.33 0)
+		(at 227.33 102.87 0)
 		(effects
 			(font
 				(size 1.778 1.778)
@@ -3845,218 +4179,29 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "5c1cdb85-85c9-4848-a796-766919af9972")
+		(uuid "dea1dde4-b43e-4708-85a4-9a7dbe282854")
 	)
 	(wire
 		(pts
-			(xy 82.55 41.91) (xy 80.01 41.91)
+			(xy 123.19 54.61) (xy 125.73 54.61)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "98d7b170-18dc-4786-ba93-6e41745386a1")
-	)
-	(label "INT_M"
-		(at 80.01 41.91 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d438aadc-d03e-4a46-82b0-37eacbd90237")
-	)
-	(wire
-		(pts
-			(xy 82.55 45.72) (xy 80.01 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9c18728d-5e55-4def-b05d-229b0bf80c06")
-	)
-	(label "VIB"
-		(at 80.01 45.72 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "f8a81a79-0921-4ea3-ba2c-efb3415d2c68")
-	)
-	(wire
-		(pts
-			(xy 82.55 57.15) (xy 80.01 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aac0f3bb-224c-4443-8d05-b976acfd1d57")
-	)
-	(label "SDA"
-		(at 80.01 57.15 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e2d0250f-25a8-4d79-ab38-d58c2638aeeb")
-	)
-	(wire
-		(pts
-			(xy 82.55 60.96) (xy 80.01 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "330cd743-f42f-4095-9262-69e8212f0c59")
-	)
-	(label "SCL"
-		(at 80.01 60.96 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "592ccb19-9dc9-486f-b94d-ee13b6a5aa73")
-	)
-	(wire
-		(pts
-			(xy 82.55 64.77) (xy 80.01 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "23b13e00-d73f-42cf-99d6-4e3b5a3c72d9")
-	)
-	(label "INT_S"
-		(at 80.01 64.77 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "87e80a7f-fbb4-4daf-b818-e87b5978d340")
-	)
-	(wire
-		(pts
-			(xy 120.65 64.77) (xy 123.19 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7a309f50-0266-422a-9fe3-702613e3c360")
-	)
-	(label "FLASH_CS"
-		(at 123.19 64.77 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2a6c7619-ed2f-46c0-af55-174949d0fe62")
-	)
-	(wire
-		(pts
-			(xy 120.65 60.96) (xy 123.19 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e2d3ace1-dc79-4d72-bff9-96f64d37b520")
-	)
-	(label "SCK"
-		(at 123.19 60.96 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "fe1d774c-769e-4c03-a56a-6fd8c358dea6")
-	)
-	(wire
-		(pts
-			(xy 120.65 57.15) (xy 123.19 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ee09b610-46b3-483c-8545-8442eb1e8bcc")
-	)
-	(label "MISO"
-		(at 123.19 57.15 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b7d9b726-4eff-48d9-9908-37bbe9d9ff0a")
-	)
-	(wire
-		(pts
-			(xy 120.65 53.34) (xy 123.19 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "db99c3be-33aa-4270-9844-41f0ae8b40eb")
-	)
-	(label "MOSI"
-		(at 123.19 53.34 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8e5ac5ba-58df-4e06-b30c-50bfe2d0b206")
-	)
-	(wire
-		(pts
-			(xy 120.65 49.53) (xy 123.19 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "45e8bcde-2800-4d34-95aa-c5e0a70e39ca")
+		(uuid "52f26a74-94ec-451f-b08d-db7e77790748")
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 123.19 49.53 270)
+		(at 125.73 54.61 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "776cdc2a-a798-4984-be02-df411f5e6cfa")
+		(uuid "afa5fc2d-32a0-4bc6-a895-6379135526f4")
 		(property "Reference" "#PWR01"
-			(at 123.19 49.53 0)
+			(at 125.73 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4065,7 +4210,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 129.03 49.53 270)
+			(at 131.57 54.61 270)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4073,7 +4218,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 123.19 49.53 0)
+			(at 125.73 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4082,7 +4227,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 123.19 49.53 0)
+			(at 125.73 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4091,7 +4236,7 @@
 			)
 		)
 		(property "Description" "Power symbol"
-			(at 123.19 49.53 0)
+			(at 125.73 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4100,7 +4245,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "94355f34-22e1-45a4-91a4-89a246a3df8a")
+			(uuid "36ad8a17-1117-425c-924c-7d1a16f3b75c")
 		)
 		(instances
 			(project "struna_main_v2"
@@ -4113,25 +4258,25 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 45.72) (xy 123.19 45.72)
+			(xy 123.19 50.8) (xy 125.73 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "51444419-6c31-4327-a0fd-614a89d8d988")
+		(uuid "65385bc9-0195-4ebf-845c-862536befa46")
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 123.19 45.72 90)
+		(at 125.73 50.8 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "6a48900c-226b-4b75-a956-4e84baa9a1b6")
+		(uuid "333799e8-6ac6-46ef-8ba8-ce8edabdd3c9")
 		(property "Reference" "#PWR02"
-			(at 123.19 45.72 0)
+			(at 125.73 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4140,7 +4285,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 128.27 45.72 90)
+			(at 130.81 50.8 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4148,7 +4293,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 123.19 45.72 0)
+			(at 125.73 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4157,7 +4302,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 123.19 45.72 0)
+			(at 125.73 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4166,7 +4311,7 @@
 			)
 		)
 		(property "Description" "Power symbol"
-			(at 123.19 45.72 0)
+			(at 125.73 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4175,7 +4320,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "91c5f6c7-7d4a-4327-9a02-ad450ceada40")
+			(uuid "83b4e7ec-165e-4715-9697-12de0bca8f99")
 		)
 		(instances
 			(project "struna_main_v2"
@@ -4188,25 +4333,25 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 71.12) (xy 100.33 73.66)
+			(xy 102.87 76.2) (xy 102.87 78.74)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "62d855ed-6526-424b-981d-afb1e880089f")
+		(uuid "498b2f53-f374-4d8b-acbe-20f14f8362f3")
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 100.33 73.66 0)
+		(at 102.87 78.74 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "d8c05fdb-7084-4ebc-b6b4-bdd7b9a14bd2")
+		(uuid "c8a829b7-3d55-41ac-9210-ef30227e8711")
 		(property "Reference" "#PWR03"
-			(at 100.33 73.66 0)
+			(at 102.87 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4215,7 +4360,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 100.33 78.74 0)
+			(at 102.87 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4223,7 +4368,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 100.33 73.66 0)
+			(at 102.87 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4232,7 +4377,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 100.33 73.66 0)
+			(at 102.87 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4241,7 +4386,7 @@
 			)
 		)
 		(property "Description" "Power symbol"
-			(at 100.33 73.66 0)
+			(at 102.87 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4250,7 +4395,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "c7082203-7cf6-4ce1-9603-d6cb1fd261d9")
+			(uuid "42526929-5b74-46dd-8903-af69a7509956")
 		)
 		(instances
 			(project "struna_main_v2"
@@ -4263,35 +4408,35 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 34.29) (xy 107.95 30.48)
+			(xy 110.49 39.37) (xy 110.49 35.56)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6d268736-60a3-44f6-bf0f-8008d1650095")
+		(uuid "c406a9cf-43df-4654-9eae-ac19884c9596")
 	)
 	(wire
 		(pts
-			(xy 107.95 30.48) (xy 113.03 30.48)
+			(xy 110.49 35.56) (xy 115.57 35.56)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3104f8c4-f600-473b-b32f-97da6381486b")
+		(uuid "d4f42ed8-65e5-4e04-8f11-f4a2670cea4d")
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 113.03 30.48 90)
+		(at 115.57 35.56 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "dde493a2-760d-417e-a886-f3d289f1b031")
+		(uuid "a81a2670-42d2-4037-83a5-6829fd04d47c")
 		(property "Reference" "#PWR04"
-			(at 113.03 30.48 0)
+			(at 115.57 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4300,7 +4445,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 118.11 30.48 90)
+			(at 120.65 35.56 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4308,7 +4453,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 113.03 30.48 0)
+			(at 115.57 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4317,7 +4462,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 113.03 30.48 0)
+			(at 115.57 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4326,7 +4471,7 @@
 			)
 		)
 		(property "Description" "Power symbol"
-			(at 113.03 30.48 0)
+			(at 115.57 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4335,7 +4480,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "350d7b77-ff59-4f49-8b68-8d675de5fdab")
+			(uuid "9b568778-3afe-4174-9e3d-b9bf7cfa57fc")
 		)
 		(instances
 			(project "struna_main_v2"
@@ -4348,35 +4493,35 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 71.12) (xy 96.52 73.66)
+			(xy 99.06 76.2) (xy 99.06 78.74)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f9af2fb9-fbad-4b5c-814f-97b7cd3785ae")
+		(uuid "7c58b3c9-652a-405c-9668-50b91306da52")
 	)
 	(wire
 		(pts
-			(xy 96.52 73.66) (xy 91.44 73.66)
+			(xy 99.06 78.74) (xy 93.98 78.74)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0e10db6d-4f1c-4b1f-90c1-4bb61f5aa2d9")
+		(uuid "13c9525f-908c-4e64-b57f-eb09720bfc9d")
 	)
 	(symbol
 		(lib_id "power:+BATT")
-		(at 91.44 73.66 180)
+		(at 93.98 78.74 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "ba963c8a-edc3-48e2-ad1a-021bc1b80fc9")
+		(uuid "9f2d4340-8784-41e0-9296-7743fab2da80")
 		(property "Reference" "#PWR05"
-			(at 91.44 73.66 0)
+			(at 93.98 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4385,7 +4530,7 @@
 			)
 		)
 		(property "Value" "+BATT"
-			(at 91.44 77.47 0)
+			(at 93.98 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4393,7 +4538,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 91.44 73.66 0)
+			(at 93.98 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4402,7 +4547,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 91.44 73.66 0)
+			(at 93.98 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4411,7 +4556,7 @@
 			)
 		)
 		(property "Description" "Power symbol"
-			(at 91.44 73.66 0)
+			(at 93.98 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4420,503 +4565,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "a24e9c1e-0671-44e2-acf5-982a10b688e4")
+			(uuid "ad307719-608f-462a-878b-999fef16a5e9")
 		)
 		(instances
 			(project "struna_main_v2"
 				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
 					(reference "#PWR05")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 63.5 76.2 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "d04186b6-5889-4e72-a426-192b5ad0a60e")
-		(property "Reference" "R1"
-			(at 66.04 74.93 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4.7k"
-			(at 66.04 77.47 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 63.5 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 63.5 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 63.5 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "a013d408-968f-480b-a467-d9fbfe2e30a4")
-		)
-		(pin "2"
-			(uuid "32f3a5ba-1a25-46fd-8b06-07759055d7e7")
-		)
-		(instances
-			(project "struna_main_v2"
-				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
-					(reference "R1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 63.5 72.39 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "1c29a052-4e58-4099-8f93-6d9db80a15c2")
-		(property "Reference" "#PWR06"
-			(at 63.5 72.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 63.5 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 63.5 72.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 63.5 72.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol"
-			(at 63.5 72.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "21493205-2cd0-47b6-af37-f45385b7bb45")
-		)
-		(instances
-			(project "struna_main_v2"
-				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
-					(reference "#PWR06")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 63.5 80.01) (xy 63.5 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "df0c5174-918a-4674-bfb7-47eb153167f1")
-	)
-	(wire
-		(pts
-			(xy 63.5 82.55) (xy 66.04 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d3c4acf1-9f81-4b62-a595-5f021c3fdc4f")
-	)
-	(label "SDA"
-		(at 66.04 82.55 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a37f20fa-91c3-42e2-9bbc-34a50a7cd685")
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 77.47 76.2 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "8c996480-536f-4f23-a860-dfb79b1824b3")
-		(property "Reference" "R2"
-			(at 80.01 74.93 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4.7k"
-			(at 80.01 77.47 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 77.47 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 77.47 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 77.47 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "df1cd5c4-1ba5-4689-be3a-aff6e455b7ae")
-		)
-		(pin "2"
-			(uuid "6fa95591-20ac-48ad-b1ac-dfd60ef04a02")
-		)
-		(instances
-			(project "struna_main_v2"
-				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
-					(reference "R2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 77.47 72.39 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "c49f8ff2-f63b-4b73-bbd4-cf7cbb8b1f40")
-		(property "Reference" "#PWR07"
-			(at 77.47 72.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 77.47 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 77.47 72.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 77.47 72.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol"
-			(at 77.47 72.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "c1073a4c-c830-48ae-974c-8d145e61a747")
-		)
-		(instances
-			(project "struna_main_v2"
-				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
-					(reference "#PWR07")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 77.47 80.01) (xy 77.47 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "be5bcc04-f5b4-4927-804a-d56163daedab")
-	)
-	(wire
-		(pts
-			(xy 77.47 82.55) (xy 80.01 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5cce1015-4000-42c8-ac47-284e95ba4aec")
-	)
-	(label "SCL"
-		(at 80.01 82.55 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a88ffa93-5edd-4948-9c58-03d8972f5b2e")
-	)
-	(text "R1, R2 – pull-up за I2C шината"
-		(exclude_from_sim no)
-		(at 59.69 88.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "aa7195e6-883d-45f2-b2b6-c677d2f4637d")
-	)
-	(wire
-		(pts
-			(xy 30.48 48.26) (xy 33.02 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d324b626-74f9-423d-996b-e5c82b69300e")
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 33.02 48.26 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "eab575ab-8337-4bf3-bd0c-b6f2e141e26b")
-		(property "Reference" "#PWR08"
-			(at 33.02 48.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 33.02 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 33.02 48.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 33.02 48.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol"
-			(at 33.02 48.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "8b5959e7-bd5c-406b-8403-b4f03d6276f6")
-		)
-		(instances
-			(project "struna_main_v2"
-				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
-					(reference "#PWR08")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 30.48 50.8) (xy 41.91 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c2ad2925-be5b-4a56-880e-5c90e35013fd")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 41.91 50.8 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "dbc2dde3-f7a0-46f6-ae29-76c68dc146f2")
-		(property "Reference" "#PWR09"
-			(at 41.91 50.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 46.99 50.8 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 41.91 50.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 41.91 50.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol"
-			(at 41.91 50.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "855a75f1-28ab-4317-afaf-55414f7b5485")
-		)
-		(instances
-			(project "struna_main_v2"
-				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
-					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -4930,18 +4584,72 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b093e0cf-6ace-48d7-bcdb-40e9e2fd6213")
+		(uuid "71f08898-b2d1-432f-918f-7e1f55184115")
 	)
-	(label "SDA"
+	(symbol
+		(lib_id "power:+3V3")
 		(at 33.02 53.34 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "2fa268be-2335-4ada-8ea8-ec89eedf73f4")
+		(property "Reference" "#PWR06"
+			(at 33.02 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
-			(justify left bottom)
 		)
-		(uuid "32f7dadc-4fcf-4bc8-b64d-3b0626b2f9b6")
+		(property "Value" "+3V3"
+			(at 33.02 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 33.02 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 33.02 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol"
+			(at 33.02 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "33bbceef-5bd8-4422-8829-0be34860c876")
+		)
+		(instances
+			(project "struna_main_v2"
+				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
+					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(wire
 		(pts
@@ -4951,83 +4659,19 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7d3a97b5-0b06-4e39-8bb1-e9991b7af260")
-	)
-	(label "SCL"
-		(at 33.02 55.88 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "55a27a65-2af2-4aa2-911f-879201dd212b")
-	)
-	(wire
-		(pts
-			(xy 30.48 58.42) (xy 33.02 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "826861cb-1342-4eac-b279-062c2539e78d")
-	)
-	(label "INT_S"
-		(at 33.02 58.42 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5d421fa2-e98a-42af-9344-fedec3d2eca1")
-	)
-	(text "IMU на сателита: адрес 0x6A"
-		(exclude_from_sim no)
-		(at 13.97 88.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e380c210-a0ec-4292-9a3f-506584233c01")
-	)
-	(text "J1: 1 3V3, 2 GND, 3 SDA, 4 SCL, 5 INT"
-		(exclude_from_sim no)
-		(at 13.97 86.36 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ce66423f-42c4-4530-9b5e-39a6aa1b5dce")
-	)
-	(wire
-		(pts
-			(xy 198.12 45.72) (xy 195.58 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "30d663bf-531c-4615-b885-0dab481f8b15")
+		(uuid "b301a99c-da71-431b-b16b-08deb16d221b")
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 195.58 45.72 0)
+		(lib_id "power:GND")
+		(at 33.02 55.88 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "8b9b264d-0053-4760-9b52-96b47ab6e94e")
-		(property "Reference" "#PWR10"
-			(at 195.58 45.72 0)
+		(uuid "c70485e4-8b82-41bf-a1a1-000837a67fd1")
+		(property "Reference" "#PWR07"
+			(at 33.02 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5035,8 +4679,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+3V3"
-			(at 195.58 41.91 0)
+		(property "Value" "GND"
+			(at 38.1 55.88 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5044,7 +4688,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 195.58 45.72 0)
+			(at 33.02 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5053,7 +4697,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 195.58 45.72 0)
+			(at 33.02 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5062,7 +4706,7 @@
 			)
 		)
 		(property "Description" "Power symbol"
-			(at 195.58 45.72 0)
+			(at 33.02 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5071,7 +4715,232 @@
 			)
 		)
 		(pin "1"
-			(uuid "ef13a05b-d485-451b-b275-307918946308")
+			(uuid "fb304d5a-8c5c-4e93-9143-3b1d47e2dee5")
+		)
+		(instances
+			(project "struna_main_v2"
+				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
+					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 191.77 50.8) (xy 189.23 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c631941-37ad-4e9a-82a0-598962dd9bf6")
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 189.23 50.8 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "40ef98b8-4e50-4030-a8d6-1f1e9e9d75af")
+		(property "Reference" "#PWR08"
+			(at 189.23 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 189.23 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 189.23 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 189.23 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol"
+			(at 189.23 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f98b3c9d-6267-4524-883f-2240fddf0641")
+		)
+		(instances
+			(project "struna_main_v2"
+				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
+					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 191.77 53.34) (xy 189.23 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e618b69-46f9-4fae-b875-02281e482b66")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 189.23 53.34 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "fc942e9c-8a82-4018-a0cf-595df02ea18c")
+		(property "Reference" "#PWR09"
+			(at 189.23 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 184.15 53.34 270)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 189.23 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 189.23 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol"
+			(at 189.23 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d34e7562-3094-4456-974a-b81da2f09336")
+		)
+		(instances
+			(project "struna_main_v2"
+				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
+					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 191.77 55.88) (xy 189.23 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b149c6dd-bad0-4f27-ba45-d13628913ea7")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 189.23 55.88 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "b2917b38-cca9-469f-9fbe-2fe40dfadebb")
+		(property "Reference" "#PWR10"
+			(at 189.23 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 184.15 55.88 270)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 189.23 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 189.23 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol"
+			(at 189.23 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ec588ee6-c570-46d9-ae7c-694d5fb0a80f")
 		)
 		(instances
 			(project "struna_main_v2"
@@ -5084,25 +4953,25 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 48.26) (xy 195.58 48.26)
+			(xy 191.77 63.5) (xy 189.23 63.5)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a4e6cc7e-37ef-42ce-9379-d28ad9576ac3")
+		(uuid "f1fceee6-7305-4dc4-868f-ea84f8936f32")
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 195.58 48.26 270)
+		(at 189.23 63.5 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "ba7bd48f-7fb6-4cca-8fb0-dd56a663c34c")
+		(uuid "ae66845e-fb9c-4520-a41d-494f81728b0b")
 		(property "Reference" "#PWR11"
-			(at 195.58 48.26 0)
+			(at 189.23 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5111,7 +4980,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 190.5 48.26 270)
+			(at 184.15 63.5 270)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5119,7 +4988,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 195.58 48.26 0)
+			(at 189.23 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5128,7 +4997,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 195.58 48.26 0)
+			(at 189.23 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5137,7 +5006,7 @@
 			)
 		)
 		(property "Description" "Power symbol"
-			(at 195.58 48.26 0)
+			(at 189.23 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5146,7 +5015,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "a5e914d4-841d-4579-810f-0ed50a6bd208")
+			(uuid "e5c42759-0187-45d8-b5cd-5e42bbaec12f")
 		)
 		(instances
 			(project "struna_main_v2"
@@ -5159,25 +5028,25 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 50.8) (xy 195.58 50.8)
+			(xy 191.77 66.04) (xy 189.23 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "41c79eb9-adfd-4689-9bbd-b8319d1acff0")
+		(uuid "ef9e6c6e-4ca8-4b45-84ab-7067c54119c8")
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 195.58 50.8 270)
+		(at 189.23 66.04 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "01d1d7d3-5bc0-469d-ad8a-f1ea32e4b6e4")
+		(uuid "5ae2488b-1fd1-45b7-99ee-4ab613c004da")
 		(property "Reference" "#PWR12"
-			(at 195.58 50.8 0)
+			(at 189.23 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5186,7 +5055,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 190.5 50.8 270)
+			(at 184.15 66.04 270)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5194,7 +5063,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 195.58 50.8 0)
+			(at 189.23 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5203,7 +5072,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 195.58 50.8 0)
+			(at 189.23 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5212,7 +5081,7 @@
 			)
 		)
 		(property "Description" "Power symbol"
-			(at 195.58 50.8 0)
+			(at 189.23 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5221,7 +5090,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "cc38982e-272c-4c96-8ffc-810c09921307")
+			(uuid "cbecb702-b9eb-47a0-bfc8-1a4e137641c7")
 		)
 		(instances
 			(project "struna_main_v2"
@@ -5234,25 +5103,25 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 58.42) (xy 195.58 58.42)
+			(xy 191.77 60.96) (xy 189.23 60.96)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "bf448c2f-b8b6-4db1-9e75-b8926a20b3b4")
+		(uuid "741e5be8-82a7-4478-9184-f00985883002")
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 195.58 58.42 270)
+		(lib_id "power:+3V3")
+		(at 189.23 60.96 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "781b2a17-bf14-43a9-a0e1-2c1d1c5541cf")
+		(uuid "ee89dce7-762a-4649-b0c3-7b8beee62b86")
 		(property "Reference" "#PWR13"
-			(at 195.58 58.42 0)
+			(at 189.23 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5260,8 +5129,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND"
-			(at 190.5 58.42 270)
+		(property "Value" "+3V3"
+			(at 183.39 60.96 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5269,7 +5138,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 195.58 58.42 0)
+			(at 189.23 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5278,7 +5147,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 195.58 58.42 0)
+			(at 189.23 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5287,7 +5156,7 @@
 			)
 		)
 		(property "Description" "Power symbol"
-			(at 195.58 58.42 0)
+			(at 189.23 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5296,7 +5165,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "de2ea289-2f24-4db7-9464-65fa2996f846")
+			(uuid "c5ba55ab-66ec-454e-844f-f715fd13535f")
 		)
 		(instances
 			(project "struna_main_v2"
@@ -5309,25 +5178,25 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 60.96) (xy 195.58 60.96)
+			(xy 234.95 55.88) (xy 237.49 55.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d3b5c691-56e7-407b-a2ff-57cc1e89aa05")
+		(uuid "3242647d-7e76-42da-bd0d-67e52ed1dad9")
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 195.58 60.96 270)
+		(lib_id "power:+3V3")
+		(at 237.49 55.88 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "4ed04ad6-c10c-4eb7-aa71-cf7a5b7ae6bc")
+		(uuid "5ab0b6db-ef0f-4c9b-8f35-850bbc17fbd8")
 		(property "Reference" "#PWR14"
-			(at 195.58 60.96 0)
+			(at 237.49 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5335,8 +5204,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND"
-			(at 190.5 60.96 270)
+		(property "Value" "+3V3"
+			(at 243.33 55.88 270)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5344,7 +5213,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 195.58 60.96 0)
+			(at 237.49 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5353,7 +5222,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 195.58 60.96 0)
+			(at 237.49 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5362,7 +5231,7 @@
 			)
 		)
 		(property "Description" "Power symbol"
-			(at 195.58 60.96 0)
+			(at 237.49 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5371,7 +5240,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "a710d41a-f1c4-4542-8c2c-b1fe4427bbf8")
+			(uuid "c40ba0fc-9be6-4dc3-9acf-ee840a50fcd3")
 		)
 		(instances
 			(project "struna_main_v2"
@@ -5384,46 +5253,25 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 53.34) (xy 187.96 53.34)
+			(xy 234.95 66.04) (xy 237.49 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "63758c2f-b561-43a1-99bd-2a652eb4bd7a")
-	)
-	(label "INT_M"
-		(at 187.96 53.34 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "f284a3ea-c029-498f-bc02-8a31ab247a39")
-	)
-	(wire
-		(pts
-			(xy 198.12 55.88) (xy 195.58 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6fbe4fe3-0082-43ae-8c9c-da0008b19563")
+		(uuid "61a48b1c-8331-4b00-be3c-86f00de2ac35")
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 195.58 55.88 90)
+		(at 237.49 66.04 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "6c19b2e1-4c71-4735-b118-a39bcf5ff91d")
+		(uuid "1e299dba-48c2-4d4f-9c57-30302fd52b6e")
 		(property "Reference" "#PWR15"
-			(at 195.58 55.88 0)
+			(at 237.49 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5432,7 +5280,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 189.74 55.88 90)
+			(at 243.33 66.04 270)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5440,7 +5288,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 195.58 55.88 0)
+			(at 237.49 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5449,7 +5297,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 195.58 55.88 0)
+			(at 237.49 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5458,7 +5306,7 @@
 			)
 		)
 		(property "Description" "Power symbol"
-			(at 195.58 55.88 0)
+			(at 237.49 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5467,7 +5315,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "83b90ffc-cc8f-4acf-8084-2a154a0e2369")
+			(uuid "c86d0796-2c5e-46c4-9e9e-dc25395bac3c")
 		)
 		(instances
 			(project "struna_main_v2"
@@ -5478,221 +5326,29 @@
 			)
 		)
 	)
-	(wire
-		(pts
-			(xy 241.3 50.8) (xy 243.84 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cc6444e1-da37-42b4-b394-28b0a434d1ca")
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 243.84 50.8 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "941a4a0f-2a1b-4e96-9a3f-adfd7d309e68")
-		(property "Reference" "#PWR16"
-			(at 243.84 50.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 249.68 50.8 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 243.84 50.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 243.84 50.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol"
-			(at 243.84 50.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "3a826962-0440-4d78-8f5d-ea480ee916bd")
-		)
-		(instances
-			(project "struna_main_v2"
-				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
-					(reference "#PWR16")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 241.3 60.96) (xy 243.84 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "24a814bd-adb5-450f-9995-b8c66ca5595d")
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 243.84 60.96 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "844dcfa9-d9a7-4d40-ab8d-da69ab4bbbf2")
-		(property "Reference" "#PWR17"
-			(at 243.84 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 249.68 60.96 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 243.84 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 243.84 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol"
-			(at 243.84 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "95941691-e3f6-4668-ad8f-1c8ca19ea002")
-		)
-		(instances
-			(project "struna_main_v2"
-				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
-					(reference "#PWR17")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 241.3 45.72) (xy 243.84 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "85d84a06-5735-47bd-a82b-8c6ac44a8b54")
-	)
-	(label "SDA"
-		(at 243.84 45.72 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b7873077-a9ff-4f09-9bf0-7caa8b34ecf5")
-	)
-	(wire
-		(pts
-			(xy 241.3 48.26) (xy 243.84 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0e7d004c-6026-44af-a88a-9a41f7871815")
-	)
-	(label "SCL"
-		(at 243.84 48.26 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8985ab92-826f-42b4-9651-cf75300607ed")
+	(no_connect
+		(at 234.95 63.5)
+		(uuid "94f6ce44-bcdb-4c4d-936b-327a835ae4af")
 	)
 	(no_connect
-		(at 241.3 58.42)
-		(uuid "3ba94dc4-45b0-4351-8bb1-3db2d91b30b3")
+		(at 234.95 60.96)
+		(uuid "1041ce5a-71bf-47e3-a76d-8fde59b28368")
 	)
 	(no_connect
-		(at 241.3 55.88)
-		(uuid "d6b2cd01-2e67-4272-a2a5-a2f55ef282b5")
-	)
-	(no_connect
-		(at 241.3 53.34)
-		(uuid "0d9061a3-7869-4000-b143-8fc7b4d3d342")
+		(at 234.95 58.42)
+		(uuid "b831d116-3e30-4edc-a2e9-5f4352719a0b")
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 204.47 76.2 0)
+		(at 261.62 58.42 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "9bc296da-21b4-4d2b-8e62-cd3d7c232c29")
+		(uuid "e5fa0a37-0401-4b86-87f7-c8dbfa048004")
 		(property "Reference" "C1"
-			(at 207.01 74.93 0)
+			(at 264.16 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5701,7 +5357,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 207.01 77.47 0)
+			(at 264.16 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5710,7 +5366,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 204.47 76.2 0)
+			(at 261.62 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5719,7 +5375,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 204.47 76.2 0)
+			(at 261.62 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5728,7 +5384,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 204.47 76.2 0)
+			(at 261.62 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5737,10 +5393,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "4a4911bf-babb-477b-a3b1-77d9a9b0208b")
+			(uuid "87d51c15-ccbc-4108-8a10-742e6742e652")
 		)
 		(pin "2"
-			(uuid "02d2447f-d992-4794-ad63-ababa220d738")
+			(uuid "2bcb48dc-3e95-4178-93c6-5af7feea4048")
 		)
 		(instances
 			(project "struna_main_v2"
@@ -5753,15 +5409,15 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 204.47 72.39 0)
+		(at 261.62 54.61 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "8d15aa4e-5f9a-40f0-9feb-08fea86a086e")
-		(property "Reference" "#PWR18"
-			(at 204.47 72.39 0)
+		(uuid "39f8ec07-ddb3-4bbc-a675-5ff56d2b7685")
+		(property "Reference" "#PWR16"
+			(at 261.62 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5770,7 +5426,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 204.47 68.58 0)
+			(at 261.62 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5778,7 +5434,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 204.47 72.39 0)
+			(at 261.62 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5787,7 +5443,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 204.47 72.39 0)
+			(at 261.62 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5796,7 +5452,7 @@
 			)
 		)
 		(property "Description" "Power symbol"
-			(at 204.47 72.39 0)
+			(at 261.62 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5805,12 +5461,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "2e54605d-5258-4c41-86c3-ab00829a6067")
+			(uuid "8e6e62f6-470f-4ce5-b928-48339b35e120")
 		)
 		(instances
 			(project "struna_main_v2"
 				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
-					(reference "#PWR18")
+					(reference "#PWR16")
 					(unit 1)
 				)
 			)
@@ -5818,15 +5474,15 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 204.47 80.01 0)
+		(at 261.62 62.23 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "0046ca4a-72a2-4f26-a685-686dce0a7dda")
-		(property "Reference" "#PWR19"
-			(at 204.47 80.01 0)
+		(uuid "e3f96fc6-e96a-4763-8e05-38cc90c0669c")
+		(property "Reference" "#PWR17"
+			(at 261.62 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5835,7 +5491,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 204.47 85.09 0)
+			(at 261.62 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5843,7 +5499,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 204.47 80.01 0)
+			(at 261.62 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5852,7 +5508,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 204.47 80.01 0)
+			(at 261.62 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5861,7 +5517,7 @@
 			)
 		)
 		(property "Description" "Power symbol"
-			(at 204.47 80.01 0)
+			(at 261.62 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5870,12 +5526,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "b477876f-500b-4c65-a45b-edc7c38bc771")
+			(uuid "b54b8d77-5c80-4578-a225-80501cf6eec9")
 		)
 		(instances
 			(project "struna_main_v2"
 				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
-					(reference "#PWR19")
+					(reference "#PWR17")
 					(unit 1)
 				)
 			)
@@ -5883,15 +5539,15 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 234.95 76.2 0)
+		(at 274.32 58.42 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "cf38e387-c1b8-4136-beff-00f550c6c197")
+		(uuid "cf72e7c7-2f2f-4aed-9556-ef42425fb043")
 		(property "Reference" "C2"
-			(at 237.49 74.93 0)
+			(at 276.86 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5900,7 +5556,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 237.49 77.47 0)
+			(at 276.86 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5909,7 +5565,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 234.95 76.2 0)
+			(at 274.32 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5918,7 +5574,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 234.95 76.2 0)
+			(at 274.32 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5927,7 +5583,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 234.95 76.2 0)
+			(at 274.32 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5936,10 +5592,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "18377f20-97fe-44ec-86b6-ab06e3c5eea9")
+			(uuid "b75cd004-eb9a-4629-b23b-bfed6d240040")
 		)
 		(pin "2"
-			(uuid "09c966d7-b757-4a47-979a-8faf4c914b71")
+			(uuid "41092503-634a-47fe-af8a-4b0e4b2df757")
 		)
 		(instances
 			(project "struna_main_v2"
@@ -5952,15 +5608,15 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 234.95 72.39 0)
+		(at 274.32 54.61 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "85e790b2-8cc5-46bf-82c5-611c779dbea5")
-		(property "Reference" "#PWR20"
-			(at 234.95 72.39 0)
+		(uuid "6d090d23-a3c5-4fb7-99b1-cb4b21364a03")
+		(property "Reference" "#PWR18"
+			(at 274.32 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5969,7 +5625,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 234.95 68.58 0)
+			(at 274.32 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5977,7 +5633,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 234.95 72.39 0)
+			(at 274.32 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5986,7 +5642,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 234.95 72.39 0)
+			(at 274.32 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5995,7 +5651,7 @@
 			)
 		)
 		(property "Description" "Power symbol"
-			(at 234.95 72.39 0)
+			(at 274.32 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6004,7 +5660,147 @@
 			)
 		)
 		(pin "1"
-			(uuid "690ed0ff-230b-486f-8762-8ffcfc91defd")
+			(uuid "eff29917-92c4-46ba-9cdf-ad34f7dea9f4")
+		)
+		(instances
+			(project "struna_main_v2"
+				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
+					(reference "#PWR18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 274.32 62.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "b48c1af2-61e6-4be6-9b71-c0ff48cdb9d6")
+		(property "Reference" "#PWR19"
+			(at 274.32 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 274.32 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 274.32 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 274.32 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol"
+			(at 274.32 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "59b21f42-6cf2-4c99-9a31-6b66e1e2f6c6")
+		)
+		(instances
+			(project "struna_main_v2"
+				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
+					(reference "#PWR19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 30.48 130.81) (xy 33.02 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "caa7f096-5646-47f7-a316-a4e120909cb8")
+	)
+	(symbol
+		(lib_id "power:+BATT")
+		(at 33.02 130.81 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "ab12e658-9ab4-4592-891b-997762e933d7")
+		(property "Reference" "#PWR20"
+			(at 33.02 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+BATT"
+			(at 33.02 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 33.02 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 33.02 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol"
+			(at 33.02 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e07274c3-129c-4a17-a80b-512037136c8e")
 		)
 		(instances
 			(project "struna_main_v2"
@@ -6015,17 +5811,27 @@
 			)
 		)
 	)
+	(wire
+		(pts
+			(xy 30.48 133.35) (xy 33.02 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7afb25ef-de51-4611-800c-bfe4787f8177")
+	)
 	(symbol
 		(lib_id "power:GND")
-		(at 234.95 80.01 0)
+		(at 33.02 133.35 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "4314ae45-08f2-4c16-88ef-a09675bd603e")
+		(uuid "706ae02e-b8a7-4d91-a25b-9de1f931ffa1")
 		(property "Reference" "#PWR21"
-			(at 234.95 80.01 0)
+			(at 33.02 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6034,7 +5840,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 234.95 85.09 0)
+			(at 38.1 133.35 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6042,7 +5848,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 234.95 80.01 0)
+			(at 33.02 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6051,7 +5857,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 234.95 80.01 0)
+			(at 33.02 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6060,7 +5866,7 @@
 			)
 		)
 		(property "Description" "Power symbol"
-			(at 234.95 80.01 0)
+			(at 33.02 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6069,7 +5875,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "d6d1a0bf-3cbc-4d74-99a8-bd3f23109521")
+			(uuid "9fad9f35-5b4a-4ae7-86e5-0180cd9fe7b0")
 		)
 		(instances
 			(project "struna_main_v2"
@@ -6080,49 +5886,17 @@
 			)
 		)
 	)
-	(text "SA0 = 3V3 → адрес 0x6B, CS = 3V3 → I2C"
-		(exclude_from_sim no)
-		(at 156.21 88.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "dad49810-38cd-449c-b1dd-c832e9b36e27")
-	)
-	(text "C1 – Vdd (пин 8), C2 – Vdd_IO (пин 5)"
-		(exclude_from_sim no)
-		(at 156.21 86.36 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "49f05aea-aa9d-4f76-85b8-eaacca574a64")
-	)
-	(wire
-		(pts
-			(xy 30.48 120.65) (xy 33.02 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "698adc14-6f7e-4fc1-b914-eb3b715822cc")
-	)
 	(symbol
-		(lib_id "power:+BATT")
-		(at 33.02 120.65 0)
+		(lib_id "power:+3V3")
+		(at 19.05 146.05 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "f50f7a1f-5a65-4bd2-87ba-4e251ac099ae")
+		(uuid "1ee38611-50b8-4da7-b26c-f7c251ffa6d7")
 		(property "Reference" "#PWR22"
-			(at 33.02 120.65 0)
+			(at 19.05 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6130,8 +5904,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+BATT"
-			(at 33.02 116.84 0)
+		(property "Value" "+3V3"
+			(at 19.05 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6139,7 +5913,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 33.02 120.65 0)
+			(at 19.05 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6148,7 +5922,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 33.02 120.65 0)
+			(at 19.05 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6157,7 +5931,7 @@
 			)
 		)
 		(property "Description" "Power symbol"
-			(at 33.02 120.65 0)
+			(at 19.05 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6166,7 +5940,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "a20d7531-734e-4a64-9768-120940cb7f13")
+			(uuid "8b16dcf4-225a-4533-81aa-68b2bd640e50")
 		)
 		(instances
 			(project "struna_main_v2"
@@ -6177,168 +5951,17 @@
 			)
 		)
 	)
-	(wire
-		(pts
-			(xy 30.48 123.19) (xy 33.02 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d30e7055-2e5e-441b-b055-bed794be8fc0")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 33.02 123.19 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "3bc78909-8335-4fce-bbd9-ebf8c5c34f17")
-		(property "Reference" "#PWR23"
-			(at 33.02 123.19 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 38.1 123.19 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 33.02 123.19 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 33.02 123.19 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol"
-			(at 33.02 123.19 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "de0a8044-3fbe-4e14-8059-124da3f8aa14")
-		)
-		(instances
-			(project "struna_main_v2"
-				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
-					(reference "#PWR23")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(text "J2 – LiPo батерия 3.7 V"
-		(exclude_from_sim no)
-		(at 13.97 132.08 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9e216fe4-9ef8-48ca-bafc-d27328500d29")
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 20.32 144.78 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "6ac1e728-4aff-4e06-bec2-959338af0420")
-		(property "Reference" "#PWR24"
-			(at 20.32 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 20.32 140.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 20.32 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 20.32 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol"
-			(at 20.32 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "e161d04c-7e04-4165-afe9-6c2827a75a41")
-		)
-		(instances
-			(project "struna_main_v2"
-				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
-					(reference "#PWR24")
-					(unit 1)
-				)
-			)
-		)
-	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 20.32 144.78 180)
+		(at 19.05 146.05 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "ce82b801-5797-4be6-8fee-3eae3a7c1942")
+		(uuid "c44315b7-5774-49f4-b08b-af5a52013c3a")
 		(property "Reference" "#FLG01"
-			(at 20.32 144.78 0)
+			(at 19.05 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6347,7 +5970,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 20.32 149.86 0)
+			(at 19.05 151.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6355,7 +5978,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 20.32 144.78 0)
+			(at 19.05 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6364,7 +5987,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 20.32 144.78 0)
+			(at 19.05 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6373,7 +5996,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 20.32 144.78 0)
+			(at 19.05 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6382,7 +6005,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "588307b2-2563-48ea-801b-bc1d640ecaa7")
+			(uuid "74f16067-b47d-4092-ada2-43218425c99b")
 		)
 		(instances
 			(project "struna_main_v2"
@@ -6395,15 +6018,15 @@
 	)
 	(symbol
 		(lib_id "power:+BATT")
-		(at 33.02 144.78 0)
+		(at 30.48 146.05 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "af383f95-3b0c-4332-b29a-90b88bf20215")
-		(property "Reference" "#PWR25"
-			(at 33.02 144.78 0)
+		(uuid "90fdedc9-b586-42b9-a82a-78406a4b4e98")
+		(property "Reference" "#PWR23"
+			(at 30.48 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6412,7 +6035,7 @@
 			)
 		)
 		(property "Value" "+BATT"
-			(at 33.02 140.97 0)
+			(at 30.48 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6420,7 +6043,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 33.02 144.78 0)
+			(at 30.48 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6429,7 +6052,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 33.02 144.78 0)
+			(at 30.48 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6438,7 +6061,7 @@
 			)
 		)
 		(property "Description" "Power symbol"
-			(at 33.02 144.78 0)
+			(at 30.48 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6447,12 +6070,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "ede4c8f8-8d76-4793-beb8-a8836f6c1d95")
+			(uuid "5f3b2945-935f-43d8-8bc8-eed1028f9927")
 		)
 		(instances
 			(project "struna_main_v2"
 				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
-					(reference "#PWR25")
+					(reference "#PWR23")
 					(unit 1)
 				)
 			)
@@ -6460,15 +6083,15 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 33.02 144.78 180)
+		(at 30.48 146.05 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "e234679e-718f-49e0-abe9-cdaf638fdbf6")
+		(uuid "2f5e75a0-22df-44d3-947a-06a684f63df0")
 		(property "Reference" "#FLG02"
-			(at 33.02 144.78 0)
+			(at 30.48 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6477,7 +6100,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 33.02 149.86 0)
+			(at 30.48 151.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6485,7 +6108,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 33.02 144.78 0)
+			(at 30.48 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6494,7 +6117,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 33.02 144.78 0)
+			(at 30.48 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6503,7 +6126,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 33.02 144.78 0)
+			(at 30.48 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6512,7 +6135,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "7443826c-4094-4dd4-9b73-79590abbb299")
+			(uuid "fed80a43-21c2-4a05-a250-180e970b5405")
 		)
 		(instances
 			(project "struna_main_v2"
@@ -6525,15 +6148,15 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 45.72 144.78 0)
+		(at 41.91 146.05 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "41ebdb65-ab72-4c55-a8ff-664a72f03e3e")
-		(property "Reference" "#PWR26"
-			(at 45.72 144.78 0)
+		(uuid "84667119-65bb-4a2d-9bee-e62d905b66d8")
+		(property "Reference" "#PWR24"
+			(at 41.91 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6542,7 +6165,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 45.72 149.86 0)
+			(at 41.91 151.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6550,7 +6173,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 45.72 144.78 0)
+			(at 41.91 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6559,7 +6182,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 45.72 144.78 0)
+			(at 41.91 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6568,7 +6191,7 @@
 			)
 		)
 		(property "Description" "Power symbol"
-			(at 45.72 144.78 0)
+			(at 41.91 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6577,12 +6200,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "90efb967-70e0-4653-9d1a-a2ddbd25decf")
+			(uuid "55909e52-fdaf-429d-bcc7-74efb7a3a256")
 		)
 		(instances
 			(project "struna_main_v2"
 				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
-					(reference "#PWR26")
+					(reference "#PWR24")
 					(unit 1)
 				)
 			)
@@ -6590,15 +6213,15 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 45.72 144.78 0)
+		(at 41.91 146.05 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "535f01fa-69f6-4bef-8b6a-399b29560ed7")
+		(uuid "4f0bb7ef-cdfd-4c3b-971c-d0ee5292ac66")
 		(property "Reference" "#FLG03"
-			(at 45.72 144.78 0)
+			(at 41.91 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6607,7 +6230,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 45.72 140.97 0)
+			(at 41.91 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6615,7 +6238,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 45.72 144.78 0)
+			(at 41.91 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6624,7 +6247,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 45.72 144.78 0)
+			(at 41.91 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6633,7 +6256,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 45.72 144.78 0)
+			(at 41.91 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6642,7 +6265,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "20c51c4e-0b84-4d85-bf85-a0615c495a74")
+			(uuid "19fef23a-d330-46b2-b2e1-83482bb5bd8a")
 		)
 		(instances
 			(project "struna_main_v2"
@@ -6653,175 +6276,27 @@
 			)
 		)
 	)
-	(text "PWR_FLAG – само за ERC проверката"
-		(exclude_from_sim no)
-		(at 13.97 160.02 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "bf4b3c1a-8bf3-403d-bff6-b0b1b1495731")
-	)
-	(text "Пин 1 = ПЛЮС! Провери полярността"
-		(exclude_from_sim no)
-		(at 13.97 157.48 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2bf93882-9631-4781-9f54-2088b595359d")
-	)
 	(wire
 		(pts
-			(xy 77.47 118.11) (xy 74.93 118.11)
+			(xy 80.01 135.89) (xy 77.47 135.89)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cc3625d6-bc19-4000-ae42-d6284ff98390")
-	)
-	(label "FLASH_CS"
-		(at 74.93 118.11 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c02ae55f-5605-4104-923b-f7cc11d36837")
-	)
-	(wire
-		(pts
-			(xy 77.47 120.65) (xy 74.93 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e3cc3ddb-fb85-40ad-8b7b-5ea42eb1a1f7")
-	)
-	(label "MISO"
-		(at 74.93 120.65 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "8f3a5a7b-b52e-45aa-bbcb-b94f5a0bf936")
-	)
-	(wire
-		(pts
-			(xy 77.47 123.19) (xy 74.93 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9c31f2c5-b466-4f41-a694-491e584e52b9")
-	)
-	(label "FLASH_WP"
-		(at 74.93 123.19 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "55c88a42-a627-4ff1-b9e0-79d4d2c73ad1")
-	)
-	(wire
-		(pts
-			(xy 130.81 120.65) (xy 133.35 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b50f4799-ba0e-4c02-84b2-b531c3b217f0")
-	)
-	(label "FLASH_HOLD"
-		(at 133.35 120.65 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "febf86db-af86-44ce-82e4-1f9e147d4db5")
-	)
-	(wire
-		(pts
-			(xy 130.81 123.19) (xy 133.35 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "52e92ee7-a4c0-48b9-8132-0360b278c970")
-	)
-	(label "SCK"
-		(at 133.35 123.19 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f3f52fcb-3cd5-4ded-8d10-b6e9dfbfbb34")
-	)
-	(wire
-		(pts
-			(xy 130.81 125.73) (xy 133.35 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9f09d021-f34c-44e6-a77c-cc5bbeedf389")
-	)
-	(label "MOSI"
-		(at 133.35 125.73 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "167100f4-a49c-45fc-8097-5bc4ebc8606f")
-	)
-	(wire
-		(pts
-			(xy 77.47 125.73) (xy 74.93 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0645e5b0-fd30-44d0-93f1-c295656e4bac")
+		(uuid "22626232-2395-472d-a52e-ba436a7c3c8e")
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 74.93 125.73 270)
+		(at 77.47 135.89 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "2cf2255f-eb68-42c3-b428-87e778122cad")
-		(property "Reference" "#PWR27"
-			(at 74.93 125.73 0)
+		(uuid "61b3ff8b-f725-404b-adef-e6b9223f594b")
+		(property "Reference" "#PWR25"
+			(at 77.47 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6830,7 +6305,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 69.85 125.73 270)
+			(at 72.39 135.89 270)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6838,7 +6313,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 74.93 125.73 0)
+			(at 77.47 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6847,7 +6322,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 74.93 125.73 0)
+			(at 77.47 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6856,7 +6331,7 @@
 			)
 		)
 		(property "Description" "Power symbol"
-			(at 74.93 125.73 0)
+			(at 77.47 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6865,7 +6340,167 @@
 			)
 		)
 		(pin "1"
-			(uuid "8de21ff3-206e-43a9-a794-1331caf0dd82")
+			(uuid "fc2bede1-539e-42df-bffb-668516b41bcb")
+		)
+		(instances
+			(project "struna_main_v2"
+				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
+					(reference "#PWR25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 133.35 128.27) (xy 135.89 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "386b463b-0c53-4eb3-aedd-948c9120b886")
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 135.89 128.27 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "1fcddaa0-d919-4681-b560-181648f05219")
+		(property "Reference" "#PWR26"
+			(at 135.89 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 135.89 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 135.89 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 135.89 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol"
+			(at 135.89 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c845348b-8882-44f0-b1db-a91f9462d297")
+		)
+		(instances
+			(project "struna_main_v2"
+				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
+					(reference "#PWR26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 100.33 123.19) (xy 100.33 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "495a4dcd-ff44-4f99-8923-49603d70c707")
+	)
+	(wire
+		(pts
+			(xy 100.33 120.65) (xy 97.79 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe9fc9fe-f15d-4a40-97e5-ecc59129ab4d")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 97.79 120.65 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "b4e1bd8b-229b-479a-90ba-20ec125bb16f")
+		(property "Reference" "#PWR27"
+			(at 97.79 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 92.71 120.65 270)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 97.79 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 97.79 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol"
+			(at 97.79 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "db32a532-167c-49de-aa60-bb64b7de1b54")
 		)
 		(instances
 			(project "struna_main_v2"
@@ -6876,177 +6511,17 @@
 			)
 		)
 	)
-	(wire
-		(pts
-			(xy 130.81 118.11) (xy 133.35 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "47b665b1-7a91-47e5-97d7-095e7cad7857")
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 133.35 118.11 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "953e00cf-253d-4633-a3d2-2af5bc2df89b")
-		(property "Reference" "#PWR28"
-			(at 133.35 118.11 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 133.35 114.3 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 133.35 118.11 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 133.35 118.11 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol"
-			(at 133.35 118.11 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "0b5d8f81-53bc-4868-8940-a4c31386b475")
-		)
-		(instances
-			(project "struna_main_v2"
-				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
-					(reference "#PWR28")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 97.79 113.03) (xy 97.79 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f7c496e7-e9f0-46f2-bd86-5bd558f93556")
-	)
-	(wire
-		(pts
-			(xy 97.79 110.49) (xy 95.25 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f7f3c2b9-d43d-4a05-bc31-c863f0d09127")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 95.25 110.49 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "1e10a74f-03ac-4f4b-b645-f1b295728650")
-		(property "Reference" "#PWR29"
-			(at 95.25 110.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 90.17 110.49 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 95.25 110.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 95.25 110.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol"
-			(at 95.25 110.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "5e0a1010-0135-48b9-b296-75e453522fde")
-		)
-		(instances
-			(project "struna_main_v2"
-				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
-					(reference "#PWR29")
-					(unit 1)
-				)
-			)
-		)
-	)
 	(symbol
 		(lib_id "Device:C")
-		(at 71.12 144.78 0)
+		(at 72.39 146.05 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "bef7bf11-ee2e-44dd-89ce-262c44e2a5ac")
+		(uuid "26468bc4-0490-42a7-afe1-36af91dc7a28")
 		(property "Reference" "C3"
-			(at 73.66 143.51 0)
+			(at 74.93 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7055,7 +6530,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 73.66 146.05 0)
+			(at 74.93 147.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7064,7 +6539,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 71.12 144.78 0)
+			(at 72.39 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7073,7 +6548,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 71.12 144.78 0)
+			(at 72.39 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7082,7 +6557,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 71.12 144.78 0)
+			(at 72.39 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7091,10 +6566,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "220f6f9c-91d0-48d8-bc08-a39756e6dc36")
+			(uuid "e89d358b-5b7f-430c-9266-a01c4f411242")
 		)
 		(pin "2"
-			(uuid "d1b0ab70-b0f7-4fa9-98a2-00e4731eed65")
+			(uuid "2665efa5-e8c9-41d0-95c7-e3471caa1855")
 		)
 		(instances
 			(project "struna_main_v2"
@@ -7107,15 +6582,15 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 71.12 140.97 0)
+		(at 72.39 142.24 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "cacc3b90-e278-4bf3-8a2f-0d0611cb44ec")
-		(property "Reference" "#PWR30"
-			(at 71.12 140.97 0)
+		(uuid "37d8883d-f23c-46f9-a868-f40357d1aa1f")
+		(property "Reference" "#PWR28"
+			(at 72.39 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7124,7 +6599,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 71.12 137.16 0)
+			(at 72.39 138.43 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7132,7 +6607,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 71.12 140.97 0)
+			(at 72.39 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7141,7 +6616,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 71.12 140.97 0)
+			(at 72.39 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7150,7 +6625,7 @@
 			)
 		)
 		(property "Description" "Power symbol"
-			(at 71.12 140.97 0)
+			(at 72.39 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7159,7 +6634,369 @@
 			)
 		)
 		(pin "1"
-			(uuid "88f6c026-5d2d-4ad3-a1be-1fea978fb802")
+			(uuid "20022a99-4a26-4209-99d4-d3f76da8d591")
+		)
+		(instances
+			(project "struna_main_v2"
+				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
+					(reference "#PWR28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 72.39 149.86 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "c20543cb-5cc9-43ef-86a1-8db040754e00")
+		(property "Reference" "#PWR29"
+			(at 72.39 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 72.39 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 72.39 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 72.39 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol"
+			(at 72.39 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3e1d6851-5520-4686-b520-30b4cdfb974c")
+		)
+		(instances
+			(project "struna_main_v2"
+				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
+					(reference "#PWR29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 30.48 58.42) (xy 46.99 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f73e568-ceac-4ebd-b39f-4138b1c54659")
+	)
+	(wire
+		(pts
+			(xy 46.99 58.42) (xy 46.99 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6b2ab5a-18bc-4845-aa55-4afc333f49de")
+	)
+	(wire
+		(pts
+			(xy 46.99 62.23) (xy 66.04 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f2e6f06-d94c-4f79-afdc-773b4ef1ea27")
+	)
+	(wire
+		(pts
+			(xy 66.04 62.23) (xy 77.47 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6857c949-c986-4770-99c7-a31a9c43d8eb")
+	)
+	(wire
+		(pts
+			(xy 77.47 62.23) (xy 85.09 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53f4e043-fb24-49fb-aa9c-18d2e686d2e7")
+	)
+	(wire
+		(pts
+			(xy 30.48 60.96) (xy 44.45 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "998b596e-d1f0-4f36-a213-198d2d724a00")
+	)
+	(wire
+		(pts
+			(xy 44.45 60.96) (xy 44.45 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42aa2dd3-2b40-478f-bb1b-49419c3995f7")
+	)
+	(wire
+		(pts
+			(xy 44.45 66.04) (xy 57.15 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b369841f-4268-4660-b6ce-bc7b467d333e")
+	)
+	(wire
+		(pts
+			(xy 57.15 66.04) (xy 74.93 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49d3d759-ec84-42c0-a8aa-c723536e50de")
+	)
+	(wire
+		(pts
+			(xy 74.93 66.04) (xy 85.09 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0326f6d0-bc59-40b7-aed5-c70fa1aba35b")
+	)
+	(wire
+		(pts
+			(xy 30.48 63.5) (xy 41.91 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a405128-4945-44d0-89c6-3a09548add08")
+	)
+	(wire
+		(pts
+			(xy 41.91 63.5) (xy 41.91 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2af6791-0200-4f07-9aad-d74feed579cf")
+	)
+	(wire
+		(pts
+			(xy 41.91 69.85) (xy 85.09 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58efcf1a-3675-4fe2-b496-25366de2295a")
+	)
+	(label "SDA"
+		(at 41.91 58.42 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e99160cd-e54f-4927-b4cf-9c6f3a7c4e3c")
+	)
+	(label "SCL"
+		(at 35.56 60.96 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fc524f6a-3756-4f14-b42b-7b23c08544ee")
+	)
+	(label "INT_S"
+		(at 35.56 63.5 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "22c07358-329c-49a0-810e-8af9a9de98be")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 66.04 52.07 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7763468a-40f6-4117-80d6-aac27a736b80")
+		(property "Reference" "R1"
+			(at 68.58 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 68.58 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 66.04 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 66.04 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 66.04 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "27aae636-64b1-44b3-abde-a96c043cfe22")
+		)
+		(pin "2"
+			(uuid "267906e4-e645-435b-8e1b-2a77dc554249")
+		)
+		(instances
+			(project "struna_main_v2"
+				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 66.04 48.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "73d4b9c6-f773-4980-a2cb-d99fe67261fc")
+		(property "Reference" "#PWR30"
+			(at 66.04 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 66.04 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 66.04 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 66.04 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol"
+			(at 66.04 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5ce192ba-c86b-421c-a74c-5b74c0fd4c0d")
 		)
 		(instances
 			(project "struna_main_v2"
@@ -7170,34 +7007,45 @@
 			)
 		)
 	)
+	(wire
+		(pts
+			(xy 66.04 55.88) (xy 66.04 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "898bf641-7ae5-44f6-9c44-a134e4272176")
+	)
 	(symbol
-		(lib_id "power:GND")
-		(at 71.12 148.59 0)
+		(lib_id "Device:R")
+		(at 57.15 52.07 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
+		(in_bom yes)
+		(on_board yes)
 		(dnp no)
-		(uuid "1660ddb9-e279-4790-a95e-ad43b4ff7e2a")
-		(property "Reference" "#PWR31"
-			(at 71.12 148.59 0)
+		(uuid "f9ee2e45-3b57-49e3-a123-50a6d40a2c1e")
+		(property "Reference" "R2"
+			(at 59.69 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify left)
 			)
 		)
-		(property "Value" "GND"
-			(at 71.12 153.67 0)
+		(property "Value" "4.7k"
+			(at 59.69 53.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 71.12 148.59 0)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 57.15 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7206,7 +7054,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 71.12 148.59 0)
+			(at 57.15 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7214,8 +7062,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Power symbol"
-			(at 71.12 148.59 0)
+		(property "Description" ""
+			(at 57.15 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7224,7 +7072,75 @@
 			)
 		)
 		(pin "1"
-			(uuid "70621d9e-311f-46da-9bbb-0e5cb0a3c76a")
+			(uuid "63f9dedc-89a7-4d4a-a749-c1e6ac272652")
+		)
+		(pin "2"
+			(uuid "d3f8f310-5ccb-4349-84ec-4a50e0d98833")
+		)
+		(instances
+			(project "struna_main_v2"
+				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 57.15 48.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "52cac0fa-2e79-41e3-8085-a8d8813631e2")
+		(property "Reference" "#PWR31"
+			(at 57.15 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 57.15 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 57.15 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 57.15 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol"
+			(at 57.15 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c3259026-4eb8-4f53-b281-d429beda9756")
 		)
 		(instances
 			(project "struna_main_v2"
@@ -7235,17 +7151,773 @@
 			)
 		)
 	)
+	(wire
+		(pts
+			(xy 57.15 55.88) (xy 57.15 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a06c0ef-0465-428a-a8d7-3359fa82b144")
+	)
+	(wire
+		(pts
+			(xy 77.47 62.23) (xy 77.47 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83ebccad-06ed-4da0-a106-ea2f41fc03ae")
+	)
+	(wire
+		(pts
+			(xy 77.47 25.4) (xy 251.46 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "795c2ee5-91a7-4ae6-acac-98f11a851258")
+	)
+	(wire
+		(pts
+			(xy 251.46 25.4) (xy 251.46 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a303343-1718-4a35-b3f2-c93f1231908b")
+	)
+	(wire
+		(pts
+			(xy 251.46 50.8) (xy 251.46 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a9fa596-0485-44a9-9408-4d3f8076a8c6")
+	)
+	(wire
+		(pts
+			(xy 251.46 91.44) (xy 222.25 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eee70d1a-ee85-48b7-9317-589d41f6f3d3")
+	)
+	(wire
+		(pts
+			(xy 222.25 91.44) (xy 222.25 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c868cc25-5054-460f-a726-af408a403115")
+	)
+	(wire
+		(pts
+			(xy 222.25 127) (xy 222.25 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d76a1fcc-f82d-467a-a7cb-8011927d1f80")
+	)
+	(wire
+		(pts
+			(xy 222.25 132.08) (xy 237.49 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c915fa0b-81d1-44ba-bd2c-8617bd20b0c0")
+	)
+	(wire
+		(pts
+			(xy 74.93 66.04) (xy 74.93 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83dca49b-b1ce-42ce-8287-bac1753f5580")
+	)
+	(wire
+		(pts
+			(xy 74.93 22.86) (xy 254 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "885a3843-fe23-409b-bf01-27246fd2cd25")
+	)
+	(wire
+		(pts
+			(xy 254 22.86) (xy 254 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34464572-7b39-432e-86cb-8996fc699a4b")
+	)
+	(wire
+		(pts
+			(xy 254 53.34) (xy 254 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8753f75-8079-40a2-8cc6-23197aca6823")
+	)
+	(wire
+		(pts
+			(xy 254 93.98) (xy 224.79 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "713d4807-f1c9-47eb-9731-747bf3cc0e14")
+	)
+	(wire
+		(pts
+			(xy 224.79 93.98) (xy 224.79 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5621825-40d2-4246-aae9-abdbb50b79f8")
+	)
+	(wire
+		(pts
+			(xy 224.79 124.46) (xy 224.79 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9c5dc65-f5f9-44ec-991c-5221316d669e")
+	)
+	(wire
+		(pts
+			(xy 224.79 129.54) (xy 237.49 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61468286-d5e6-473d-ae89-30030a5f333c")
+	)
+	(wire
+		(pts
+			(xy 234.95 50.8) (xy 251.46 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "149c63d9-7e51-4fdb-9b50-07184b9352b9")
+	)
+	(wire
+		(pts
+			(xy 234.95 53.34) (xy 254 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f6e4d8f-d6e1-487b-bc15-31252ec1efe2")
+	)
+	(junction
+		(at 66.04 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "70fa8d07-803a-41fd-b11d-91505e86210b")
+	)
+	(junction
+		(at 57.15 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7f4f5c15-a534-482d-983e-214d1d6eea2d")
+	)
+	(junction
+		(at 77.47 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6f32d56f-cd7a-4cee-b039-3b0b588dedcb")
+	)
+	(junction
+		(at 74.93 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "70b45ab0-252b-473b-91f9-83f4b6e5d0e7")
+	)
+	(junction
+		(at 251.46 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0fc78b8a-71d4-4633-9295-0b1d1ec89243")
+	)
+	(junction
+		(at 254 53.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4ffc5a3d-0ffd-41cf-a0b3-74015c4b0bf6")
+	)
+	(junction
+		(at 106.68 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a8500dfa-acc0-4d4d-beaf-f25fb9ae43aa")
+	)
+	(junction
+		(at 222.25 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5b2712fc-5756-4011-afa3-86a0e98ce97e")
+	)
+	(junction
+		(at 224.79 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b3970856-6eb7-4879-8bc4-8834f6f72c4f")
+	)
+	(junction
+		(at 177.8 151.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3bb0af91-343d-4391-8ae6-9cb39ac8f64f")
+	)
+	(junction
+		(at 184.15 151.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e01fb319-4ce4-4a23-a5a8-e03bde91c413")
+	)
+	(junction
+		(at 175.26 153.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0ce46fe7-e7ec-4ad6-9f6e-46dca78f458c")
+	)
+	(junction
+		(at 184.15 158.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1ccd0473-dcab-43f7-8a6e-65d607981461")
+	)
+	(label "SDA"
+		(at 134.62 25.4 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4c7aab54-5d4c-4aad-8800-7bcf57ebc0ff")
+	)
+	(label "SDA"
+		(at 237.49 50.8 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "60b12ad2-b184-43eb-ba11-ff1a7ede9f0d")
+	)
+	(label "SCL"
+		(at 134.62 22.86 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "480e81c2-bc05-4e89-b1ec-f994272e7ef9")
+	)
+	(label "SCL"
+		(at 237.49 53.34 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dbc74499-0cef-434e-a114-d3556a7608dc")
+	)
+	(label "SCL"
+		(at 227.33 129.54 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "514e23e7-13ab-4989-8c05-f89781dfc25e")
+	)
+	(label "SDA"
+		(at 227.33 132.08 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d4d020ce-5904-4185-a1c3-cf91d73b4a79")
+	)
+	(wire
+		(pts
+			(xy 85.09 46.99) (xy 82.55 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4217b209-496b-4278-8df5-8f37952d8248")
+	)
+	(wire
+		(pts
+			(xy 82.55 46.99) (xy 82.55 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63561f13-8242-4837-81e5-c959447f7b00")
+	)
+	(wire
+		(pts
+			(xy 82.55 30.48) (xy 172.72 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35b2dcb6-7662-4c7f-8f53-8fea449192b8")
+	)
+	(wire
+		(pts
+			(xy 172.72 30.48) (xy 172.72 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e3739a9-6965-4c4e-a373-0958d3e82265")
+	)
+	(wire
+		(pts
+			(xy 172.72 58.42) (xy 191.77 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8bce2be-4eb9-4e41-b2ef-363fc96b9a16")
+	)
+	(label "INT_M"
+		(at 134.62 30.48 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "20981a7d-061d-4928-9a3d-57497f3b5788")
+	)
+	(label "INT_M"
+		(at 175.26 58.42 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9d294c0c-1c54-4c53-95b8-cd367ce1a584")
+	)
+	(wire
+		(pts
+			(xy 85.09 50.8) (xy 80.01 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "852fbbcf-3f39-4cea-888f-bd280499caa1")
+	)
+	(wire
+		(pts
+			(xy 80.01 50.8) (xy 80.01 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6583d038-b15a-49c6-8d38-e9bf3ecbda65")
+	)
+	(wire
+		(pts
+			(xy 80.01 27.94) (xy 162.56 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f30e2a8c-a43a-4889-8447-de71d54bdfdc")
+	)
+	(wire
+		(pts
+			(xy 162.56 27.94) (xy 162.56 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30167cfb-e5ba-4903-9aba-9f418bb828c2")
+	)
+	(wire
+		(pts
+			(xy 162.56 91.44) (xy 219.71 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "445119fe-90b1-44f0-9000-0f8b5d2aaba1")
+	)
+	(wire
+		(pts
+			(xy 219.71 91.44) (xy 219.71 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5f11724-639c-44f8-8435-e5512e6d9662")
+	)
+	(wire
+		(pts
+			(xy 219.71 137.16) (xy 237.49 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b2eea11-7f8a-4244-ab83-d533fcbe9034")
+	)
+	(label "VIB"
+		(at 134.62 27.94 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c54d8f16-e4a5-48d7-980a-abee524250e0")
+	)
+	(label "VIB"
+		(at 220.98 137.16 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e5c5c8bd-b240-4713-90c4-1d3c3096a240")
+	)
+	(wire
+		(pts
+			(xy 123.19 69.85) (xy 135.89 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10bab504-81f0-4198-8e89-1123af8b36cc")
+	)
+	(wire
+		(pts
+			(xy 135.89 69.85) (xy 135.89 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "701c560a-f20b-45f8-ab09-71c361442a0b")
+	)
+	(wire
+		(pts
+			(xy 135.89 114.3) (xy 106.68 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0852cdf3-ca62-4293-bdd6-27faaf6e7efb")
+	)
+	(wire
+		(pts
+			(xy 106.68 114.3) (xy 74.93 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e9dece9-db61-42a5-b099-c58cf0b7eed5")
+	)
+	(wire
+		(pts
+			(xy 74.93 114.3) (xy 74.93 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9bb5250-6c4b-4829-b2af-91d6d0593b9b")
+	)
+	(wire
+		(pts
+			(xy 74.93 128.27) (xy 80.01 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "869ac5ef-3ef0-4b73-ad46-33b4a3d97479")
+	)
+	(label "FLASH_CS"
+		(at 124.46 69.85 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "09d52ae6-7f76-4427-956f-bab90497bd93")
+	)
+	(label "FLASH_CS"
+		(at 87.63 114.3 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a15e2cec-5acc-42be-b05f-da5bf8848b86")
+	)
+	(wire
+		(pts
+			(xy 123.19 62.23) (xy 138.43 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8740841-bdab-4675-9462-9d7942368638")
+	)
+	(wire
+		(pts
+			(xy 138.43 62.23) (xy 138.43 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f253a78-3ff1-4011-896d-7af8b9aeebfe")
+	)
+	(wire
+		(pts
+			(xy 138.43 116.84) (xy 72.39 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44656a8c-a32c-4f3b-96ee-d21c2184c94a")
+	)
+	(wire
+		(pts
+			(xy 72.39 116.84) (xy 72.39 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c185d1a-738f-4728-98cd-1398c3ef03d8")
+	)
+	(wire
+		(pts
+			(xy 72.39 130.81) (xy 80.01 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd2d97d6-1d22-4958-ba58-41e4de7fefaf")
+	)
+	(label "MISO"
+		(at 124.46 62.23 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1d2b243b-db6a-4058-a452-9c02f2b3cb6b")
+	)
+	(label "MISO"
+		(at 74.93 130.81 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "39286e53-cbf7-4222-8bbc-c0506ce775b5")
+	)
+	(wire
+		(pts
+			(xy 123.19 66.04) (xy 154.94 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1668450a-b806-458b-9bff-b830d191259e")
+	)
+	(wire
+		(pts
+			(xy 154.94 66.04) (xy 154.94 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1d70c9a-554e-4872-910e-8f921bd066aa")
+	)
+	(wire
+		(pts
+			(xy 154.94 133.35) (xy 133.35 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "207107cc-3fe8-4bea-88e0-adf8b714b200")
+	)
+	(label "SCK"
+		(at 124.46 66.04 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fc711085-ddd6-494e-ab43-5d583c389eea")
+	)
+	(label "SCK"
+		(at 134.62 133.35 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5cbd9296-7a45-4a1e-8d87-0aa7a56fd1ae")
+	)
+	(wire
+		(pts
+			(xy 123.19 58.42) (xy 157.48 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43375b6e-11eb-4c70-a297-627fadc22363")
+	)
+	(wire
+		(pts
+			(xy 157.48 58.42) (xy 157.48 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7545be98-476c-40d9-a4ff-827b8446832b")
+	)
+	(wire
+		(pts
+			(xy 157.48 135.89) (xy 133.35 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5cfa28cd-c71b-4fc6-ac12-5027ce6cc2d2")
+	)
+	(label "MOSI"
+		(at 124.46 58.42 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3637e644-e3ca-44c3-bc89-94e209728864")
+	)
+	(label "MOSI"
+		(at 134.62 135.89 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "418e6d3b-bf75-4572-bc4b-b6bb9e5ce824")
+	)
 	(symbol
 		(lib_id "Device:R")
-		(at 88.9 144.78 0)
+		(at 106.68 110.49 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "2613a441-11cb-4d0c-935e-c103e316a621")
+		(uuid "3efc022f-fdcf-415a-8ba0-c00b36ef18c0")
 		(property "Reference" "R3"
-			(at 91.44 143.51 0)
+			(at 109.22 109.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7254,7 +7926,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 91.44 146.05 0)
+			(at 109.22 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7263,7 +7935,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 88.9 144.78 0)
+			(at 106.68 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7272,7 +7944,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 88.9 144.78 0)
+			(at 106.68 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7281,7 +7953,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 88.9 144.78 0)
+			(at 106.68 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7290,10 +7962,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "163a40a5-4ed8-473a-8e64-ae38f34ef173")
+			(uuid "253604f4-ac52-4f8d-8f53-afabd88b9c20")
 		)
 		(pin "2"
-			(uuid "274e5cd0-8f89-4934-a78b-2795fbd52272")
+			(uuid "944b4b2c-126a-48e5-982b-74a55e834e17")
 		)
 		(instances
 			(project "struna_main_v2"
@@ -7306,15 +7978,15 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 88.9 140.97 0)
+		(at 106.68 106.68 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "2ef45593-c23e-444f-80bc-fb801dcb24f3")
+		(uuid "b4079060-c534-48a5-b9b9-3e78ebaae38e")
 		(property "Reference" "#PWR32"
-			(at 88.9 140.97 0)
+			(at 106.68 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7323,7 +7995,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 88.9 137.16 0)
+			(at 106.68 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7331,7 +8003,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 88.9 140.97 0)
+			(at 106.68 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7340,7 +8012,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 88.9 140.97 0)
+			(at 106.68 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7349,7 +8021,7 @@
 			)
 		)
 		(property "Description" "Power symbol"
-			(at 88.9 140.97 0)
+			(at 106.68 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7358,7 +8030,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "53c9589d-2c4a-4229-8daf-6c25cc4e2d17")
+			(uuid "37b38ba4-9f51-4eec-be87-d588c3bb3f7e")
 		)
 		(instances
 			(project "struna_main_v2"
@@ -7371,26 +8043,16 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 148.59) (xy 88.9 151.13)
+			(xy 60.96 133.35) (xy 80.01 133.35)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "eae4ee8c-45bd-48ed-900a-972056e89794")
+		(uuid "c9bf9f41-f3fa-4f91-8ef9-2b55eeb63264")
 	)
-	(wire
-		(pts
-			(xy 88.9 151.13) (xy 91.44 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7c0363eb-bad4-4588-9e8c-b5edec9ab16d")
-	)
-	(label "FLASH_CS"
-		(at 91.44 151.13 0)
+	(label "FLASH_WP"
+		(at 69.85 133.35 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7398,19 +8060,19 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "41e2eb20-7f8c-4528-87d1-8c02446a3b51")
+		(uuid "979f94c9-7f0a-4adb-a2df-265ac8c626d2")
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 106.68 144.78 0)
+		(at 60.96 129.54 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "79190303-17d0-4a06-b597-35aa3047db07")
+		(uuid "02029a47-0897-4f1a-89b6-8890fc0f2050")
 		(property "Reference" "R4"
-			(at 109.22 143.51 0)
+			(at 63.5 128.27 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7419,7 +8081,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 109.22 146.05 0)
+			(at 63.5 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7428,7 +8090,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 106.68 144.78 0)
+			(at 60.96 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7437,7 +8099,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 106.68 144.78 0)
+			(at 60.96 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7446,7 +8108,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 106.68 144.78 0)
+			(at 60.96 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7455,10 +8117,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "6e290209-c5c8-4e54-a68a-09624436cd4d")
+			(uuid "415bc6e6-09db-4649-a8d6-83309d86d9fe")
 		)
 		(pin "2"
-			(uuid "c71b2615-3cda-4676-ba7e-f0d9e4601886")
+			(uuid "b0988371-f9d7-4dcf-95bc-b196b68f70a9")
 		)
 		(instances
 			(project "struna_main_v2"
@@ -7471,15 +8133,15 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 106.68 140.97 0)
+		(at 60.96 125.73 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "9ddea9f9-90dc-44eb-a4bc-6a715a3c6d5b")
+		(uuid "7e1113f1-5184-4fb1-9c9f-d662e890a676")
 		(property "Reference" "#PWR33"
-			(at 106.68 140.97 0)
+			(at 60.96 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7488,7 +8150,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 106.68 137.16 0)
+			(at 60.96 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7496,7 +8158,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 106.68 140.97 0)
+			(at 60.96 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7505,7 +8167,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 106.68 140.97 0)
+			(at 60.96 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7514,7 +8176,7 @@
 			)
 		)
 		(property "Description" "Power symbol"
-			(at 106.68 140.97 0)
+			(at 60.96 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7523,7 +8185,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "3d17544c-3d70-495e-9b5a-b36b0fd0dfe0")
+			(uuid "fb61d36e-7ae2-47e7-9330-761e353cc39c")
 		)
 		(instances
 			(project "struna_main_v2"
@@ -7536,26 +8198,16 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 148.59) (xy 106.68 151.13)
+			(xy 133.35 130.81) (xy 147.32 130.81)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b1fba784-63e0-4deb-a422-b3b75e7e9d4c")
+		(uuid "72fb594a-bbdc-4edb-8998-58bcf0c5eb72")
 	)
-	(wire
-		(pts
-			(xy 106.68 151.13) (xy 109.22 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "93404eed-224a-4898-a0cc-f17ee1f58544")
-	)
-	(label "FLASH_WP"
-		(at 109.22 151.13 0)
+	(label "FLASH_HOLD"
+		(at 133.35 130.81 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7563,19 +8215,19 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "b100eb58-97de-41f1-ab4f-212f126d9448")
+		(uuid "2d8718e5-f593-4612-9d36-1a6a16e2df51")
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 124.46 144.78 0)
+		(at 147.32 127 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "72f36c8b-740d-4154-b7f9-6a65a5f42e8d")
+		(uuid "1c4d6ef0-6819-4230-b976-10890e8ec705")
 		(property "Reference" "R5"
-			(at 127 143.51 0)
+			(at 149.86 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7584,7 +8236,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 127 146.05 0)
+			(at 149.86 128.27 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7593,7 +8245,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 124.46 144.78 0)
+			(at 147.32 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7602,7 +8254,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 124.46 144.78 0)
+			(at 147.32 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7611,7 +8263,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 124.46 144.78 0)
+			(at 147.32 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7620,10 +8272,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "333b8dde-4793-474f-acf9-02c85c60450f")
+			(uuid "50c0816f-8e95-4e1f-824d-0fc8a02fa64c")
 		)
 		(pin "2"
-			(uuid "e96a859f-80de-4582-adc7-9c57c88e087f")
+			(uuid "276bf3ab-4e4e-46e9-8114-9a318f90e9e9")
 		)
 		(instances
 			(project "struna_main_v2"
@@ -7636,15 +8288,15 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 124.46 140.97 0)
+		(at 147.32 123.19 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "f9ed3017-8512-48ac-80fe-35572ff06332")
+		(uuid "63dd68ad-c7c2-4c6b-bdf6-caeae9cef8de")
 		(property "Reference" "#PWR34"
-			(at 124.46 140.97 0)
+			(at 147.32 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7653,7 +8305,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 124.46 137.16 0)
+			(at 147.32 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7661,7 +8313,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 124.46 140.97 0)
+			(at 147.32 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7670,7 +8322,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 124.46 140.97 0)
+			(at 147.32 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7679,7 +8331,7 @@
 			)
 		)
 		(property "Description" "Power symbol"
-			(at 124.46 140.97 0)
+			(at 147.32 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7688,7 +8340,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "b8e813c3-8448-49a6-88c4-5ee40122adad")
+			(uuid "5594e47a-336d-4d2c-bcca-ab4377559277")
 		)
 		(instances
 			(project "struna_main_v2"
@@ -7701,120 +8353,25 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 148.59) (xy 124.46 151.13)
+			(xy 237.49 134.62) (xy 234.95 134.62)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d38dc2c2-b584-4450-9d4c-f7383a3d48b2")
-	)
-	(wire
-		(pts
-			(xy 124.46 151.13) (xy 127 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c9598a57-1a9d-4826-b64f-6aa36fca7e7f")
-	)
-	(label "FLASH_HOLD"
-		(at 127 151.13 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ed2f5724-b088-4d69-b72a-9c3a902ce768")
-	)
-	(text "SPI: D7 = CS, D8 = SCK, D9 = MISO, D10 = MOSI"
-		(exclude_from_sim no)
-		(at 59.69 160.02 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "72d0bbc1-15fd-4e27-88d3-8b78e0483298")
-	)
-	(text "C3 – VCC (пин 8), R3–R5 – pull-up за /CS, /WP, /HOLD"
-		(exclude_from_sim no)
-		(at 59.69 157.48 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5b66c333-bc92-4187-86d6-4ca74085c334")
-	)
-	(wire
-		(pts
-			(xy 234.95 119.38) (xy 232.41 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0964fedf-83d3-4322-9c28-ee81952b354b")
-	)
-	(label "SCL"
-		(at 232.41 119.38 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "9858d8a2-229d-4330-b05d-1e51b587b32b")
-	)
-	(wire
-		(pts
-			(xy 234.95 121.92) (xy 232.41 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "927d4038-fa1d-4789-92cf-20fd9daa5dc2")
-	)
-	(label "SDA"
-		(at 232.41 121.92 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e62b54da-015c-49d7-a439-c8e3a08f504c")
-	)
-	(wire
-		(pts
-			(xy 234.95 124.46) (xy 232.41 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aa97e29c-07b8-4439-bc8e-0fa6b12e5710")
+		(uuid "0754dcb3-31cc-43df-9634-1ff55a6ea0ae")
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 232.41 124.46 270)
+		(at 234.95 134.62 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "21c3e1d4-d305-40c4-b990-771cfcbced06")
+		(uuid "dd5ba1f8-0307-414a-82e8-6378ee466c2e")
 		(property "Reference" "#PWR35"
-			(at 232.41 124.46 0)
+			(at 234.95 134.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7823,7 +8380,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 227.33 124.46 270)
+			(at 229.87 134.62 270)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7831,7 +8388,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 232.41 124.46 0)
+			(at 234.95 134.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7840,7 +8397,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 232.41 124.46 0)
+			(at 234.95 134.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7849,7 +8406,7 @@
 			)
 		)
 		(property "Description" "Power symbol"
-			(at 232.41 124.46 0)
+			(at 234.95 134.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7858,7 +8415,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "2d8076a2-46c2-4f9d-9d68-668fde26aab6")
+			(uuid "5b354c9a-035d-4f50-8e8f-7a1408a8886e")
 		)
 		(instances
 			(project "struna_main_v2"
@@ -7871,56 +8428,25 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 127) (xy 232.41 127)
+			(xy 267.97 127) (xy 270.51 127)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cb3cca00-df1a-45dc-a6ea-4e8da118f98b")
-	)
-	(wire
-		(pts
-			(xy 232.41 127) (xy 232.41 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3eb28c0c-26c2-40f5-8571-e2e4d53e1402")
-	)
-	(label "VIB"
-		(at 232.41 129.54 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b92fc5ba-6ba2-4917-b0ee-bef253b87857")
-	)
-	(wire
-		(pts
-			(xy 265.43 116.84) (xy 267.97 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5b50765a-c0ed-44d2-a65b-bbef80d6edd1")
+		(uuid "d2defc61-19a1-472a-9b67-4512d448d515")
 	)
 	(symbol
 		(lib_id "power:+BATT")
-		(at 267.97 116.84 0)
+		(at 270.51 127 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "f93b29ed-994e-4df9-ac4c-7fe405efc65f")
+		(uuid "1829c096-8a3a-4643-a0e7-160c67a951d8")
 		(property "Reference" "#PWR36"
-			(at 267.97 116.84 0)
+			(at 270.51 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7929,7 +8455,7 @@
 			)
 		)
 		(property "Value" "+BATT"
-			(at 267.97 113.03 0)
+			(at 270.51 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7937,7 +8463,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 267.97 116.84 0)
+			(at 270.51 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7946,7 +8472,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 267.97 116.84 0)
+			(at 270.51 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7955,7 +8481,7 @@
 			)
 		)
 		(property "Description" "Power symbol"
-			(at 267.97 116.84 0)
+			(at 270.51 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7964,7 +8490,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "ea8b2b21-aa75-4ba9-b423-6ca58135d72e")
+			(uuid "c5fe2063-c8fa-4f56-9204-f947cf4e4347")
 		)
 		(instances
 			(project "struna_main_v2"
@@ -7976,20 +8502,20 @@
 		)
 	)
 	(no_connect
-		(at 265.43 127)
-		(uuid "554d20bc-c5bd-47de-a838-3d3d997600d1")
+		(at 267.97 137.16)
+		(uuid "cb5bbe65-9e0a-4e2e-aa23-c2ab2f288723")
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 220.98 144.78 0)
+		(at 234.95 119.38 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "bdd8f1ed-8e21-484d-b90c-f5ce263416d4")
+		(uuid "a3c0b007-244b-4a43-bb9b-a272f446a1c7")
 		(property "Reference" "C4"
-			(at 223.52 143.51 0)
+			(at 237.49 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7998,7 +8524,7 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 223.52 146.05 0)
+			(at 237.49 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8007,7 +8533,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 220.98 144.78 0)
+			(at 234.95 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8016,7 +8542,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 220.98 144.78 0)
+			(at 234.95 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8025,7 +8551,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 220.98 144.78 0)
+			(at 234.95 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8034,10 +8560,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "c50eb381-86b9-4655-9db5-34d80484d50d")
+			(uuid "d6ed4ee7-6ae5-4278-a1b3-29f7140add0a")
 		)
 		(pin "2"
-			(uuid "be6e55ba-d10a-4a4d-b82a-cda8caa84b73")
+			(uuid "b7ec1765-44dc-4994-8050-422bc9576a28")
 		)
 		(instances
 			(project "struna_main_v2"
@@ -8048,17 +8574,37 @@
 			)
 		)
 	)
+	(wire
+		(pts
+			(xy 237.49 127) (xy 234.95 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "264b3e4c-4c2c-452c-9ef9-8edcfb400687")
+	)
+	(wire
+		(pts
+			(xy 234.95 127) (xy 234.95 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "833125f1-e18c-4ce2-8f94-39617837234f")
+	)
 	(symbol
 		(lib_id "power:GND")
-		(at 220.98 148.59 0)
+		(at 234.95 115.57 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "5195a3e9-f483-422b-932f-d87d8734c227")
+		(uuid "95434d74-c52b-47c1-af76-e1ca9e03bfd4")
 		(property "Reference" "#PWR37"
-			(at 220.98 148.59 0)
+			(at 234.95 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8067,7 +8613,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 220.98 153.67 0)
+			(at 234.95 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8075,7 +8621,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 220.98 148.59 0)
+			(at 234.95 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8084,7 +8630,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 220.98 148.59 0)
+			(at 234.95 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8093,7 +8639,7 @@
 			)
 		)
 		(property "Description" "Power symbol"
-			(at 220.98 148.59 0)
+			(at 234.95 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8102,7 +8648,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "9c3db1ee-2040-4d63-9498-3b2641e2bd40")
+			(uuid "f87bac90-0192-4ad6-aa07-7e1cea93b3f2")
 		)
 		(instances
 			(project "struna_main_v2"
@@ -8113,37 +8659,17 @@
 			)
 		)
 	)
-	(wire
-		(pts
-			(xy 234.95 116.84) (xy 220.98 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "45b38714-dc22-4540-b68c-cdf2e2483632")
-	)
-	(wire
-		(pts
-			(xy 220.98 116.84) (xy 220.98 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4bb88e10-1e82-4934-8497-75f23bd5b8ab")
-	)
 	(symbol
 		(lib_id "Device:C")
-		(at 236.22 144.78 0)
+		(at 231.14 146.05 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "0fec6e92-81ae-4404-a3da-0f2ee327da29")
+		(uuid "0da89cdf-26df-416e-bdb0-4159bf7105fe")
 		(property "Reference" "C5"
-			(at 238.76 143.51 0)
+			(at 233.68 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8152,7 +8678,7 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 238.76 146.05 0)
+			(at 233.68 147.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8161,7 +8687,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 236.22 144.78 0)
+			(at 231.14 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8170,7 +8696,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 236.22 144.78 0)
+			(at 231.14 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8179,7 +8705,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 236.22 144.78 0)
+			(at 231.14 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8188,10 +8714,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "722f5f73-cbc8-4159-8b8b-4fdee11d9d78")
+			(uuid "6cd53722-1d77-4ea8-bdbf-cf50979df05a")
 		)
 		(pin "2"
-			(uuid "505c0b0d-d588-43d9-ac8a-d0ff13e6874c")
+			(uuid "ebb03ecf-582e-42c1-ac85-8c30344da536")
 		)
 		(instances
 			(project "struna_main_v2"
@@ -8204,15 +8730,15 @@
 	)
 	(symbol
 		(lib_id "power:+BATT")
-		(at 236.22 140.97 0)
+		(at 231.14 142.24 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "784d0e2d-9c14-4c2e-bf1a-3d9326b23b10")
+		(uuid "344e1e0b-b020-4739-98e8-babb1a6ad2f0")
 		(property "Reference" "#PWR38"
-			(at 236.22 140.97 0)
+			(at 231.14 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8221,7 +8747,7 @@
 			)
 		)
 		(property "Value" "+BATT"
-			(at 236.22 137.16 0)
+			(at 231.14 138.43 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8229,7 +8755,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 236.22 140.97 0)
+			(at 231.14 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8238,7 +8764,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 236.22 140.97 0)
+			(at 231.14 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8247,7 +8773,7 @@
 			)
 		)
 		(property "Description" "Power symbol"
-			(at 236.22 140.97 0)
+			(at 231.14 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8256,7 +8782,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "c426b69e-eb86-4299-800e-71110268f0ff")
+			(uuid "fc492d39-744e-4ff4-96fb-49bc837cf529")
 		)
 		(instances
 			(project "struna_main_v2"
@@ -8269,15 +8795,15 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 236.22 148.59 0)
+		(at 231.14 149.86 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "66e0e405-6ca6-4b86-84f5-f61066e647f5")
+		(uuid "3bf1987e-3d54-4083-b1d8-a0cbf24bbe8a")
 		(property "Reference" "#PWR39"
-			(at 236.22 148.59 0)
+			(at 231.14 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8286,7 +8812,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 236.22 153.67 0)
+			(at 231.14 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8294,7 +8820,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 236.22 148.59 0)
+			(at 231.14 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8303,7 +8829,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 236.22 148.59 0)
+			(at 231.14 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8312,7 +8838,7 @@
 			)
 		)
 		(property "Description" "Power symbol"
-			(at 236.22 148.59 0)
+			(at 231.14 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8321,7 +8847,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "82241df3-7d7e-4705-85cf-69645ff9f01e")
+			(uuid "4d5299f4-74d4-437a-9681-2275322d3469")
 		)
 		(instances
 			(project "struna_main_v2"
@@ -8334,16 +8860,16 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
-		(at 257.81 143.51 0)
+		(at 260.35 144.78 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "c4257e78-ee5f-4b36-bed4-b8a7ed6c3aaa")
+		(uuid "c776e0e7-db99-4e19-a741-e8b784e1937d")
 		(property "Reference" "J3"
-			(at 257.81 139.7 0)
+			(at 264.16 140.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8351,7 +8877,7 @@
 			)
 		)
 		(property "Value" "LRA мотор"
-			(at 257.81 149.86 0)
+			(at 260.35 151.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8359,7 +8885,7 @@
 			)
 		)
 		(property "Footprint" "Connector_JST:JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal"
-			(at 257.81 143.51 0)
+			(at 260.35 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8368,7 +8894,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 257.81 143.51 0)
+			(at 260.35 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8377,7 +8903,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 257.81 143.51 0)
+			(at 260.35 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8386,10 +8912,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "155d0557-cbdb-4a01-9002-644e30c76593")
+			(uuid "dd9b0b5d-b104-4b49-943f-7e4d04a9c78d")
 		)
 		(pin "2"
-			(uuid "f544f903-c605-4813-8c4a-0545a328a790")
+			(uuid "ea8650c1-111c-4cb7-8e79-d8cbfe5d0555")
 		)
 		(instances
 			(project "struna_main_v2"
@@ -8402,95 +8928,95 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 124.46) (xy 267.97 124.46)
+			(xy 267.97 134.62) (xy 270.51 134.62)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9cf413a0-89bd-42ad-bdce-ad922aa3c4c1")
+		(uuid "3dfe4852-2d34-462c-a958-8f444ce30103")
 	)
 	(wire
 		(pts
-			(xy 267.97 124.46) (xy 267.97 143.51)
+			(xy 270.51 134.62) (xy 270.51 144.78)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0e0cda09-f504-42a1-97d8-5d684772c832")
+		(uuid "9705ac2f-8c89-41b8-b61c-12f5df54399c")
 	)
 	(wire
 		(pts
-			(xy 267.97 143.51) (xy 262.89 143.51)
+			(xy 270.51 144.78) (xy 265.43 144.78)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d33e2c57-8be7-4f03-ab1b-147dce7747aa")
+		(uuid "031315c8-808d-4c2e-839d-183edb06a07b")
 	)
 	(wire
 		(pts
-			(xy 265.43 119.38) (xy 273.05 119.38)
+			(xy 267.97 129.54) (xy 275.59 129.54)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "19ad1bec-39d5-4059-a41c-6247627b1102")
+		(uuid "d511d57e-9321-44e0-976d-a6667101e1b4")
 	)
 	(wire
 		(pts
-			(xy 273.05 119.38) (xy 273.05 146.05)
+			(xy 275.59 129.54) (xy 275.59 147.32)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c73c67ed-03ba-4ac3-861b-8a7ef3e2bdf8")
+		(uuid "ccd9229e-01b7-4a44-b27f-7844fef23cc8")
 	)
 	(wire
 		(pts
-			(xy 273.05 146.05) (xy 262.89 146.05)
+			(xy 275.59 147.32) (xy 265.43 147.32)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "623d06da-82f3-4f63-ac69-bf43056e0955")
+		(uuid "428cd4c4-8483-4474-a363-37967df697e9")
 	)
 	(wire
 		(pts
-			(xy 265.43 121.92) (xy 270.51 121.92)
+			(xy 267.97 132.08) (xy 273.05 132.08)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "159d9d04-8fad-41ba-a91a-19d696f2e5b9")
+		(uuid "72b8a967-2881-4385-826e-c72b17b30c58")
 	)
 	(wire
 		(pts
-			(xy 270.51 121.92) (xy 270.51 129.54)
+			(xy 273.05 132.08) (xy 273.05 139.7)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7b45850a-bcf4-4ae8-bade-91cb4f127868")
+		(uuid "f24bdfec-841e-41d3-b261-559b2ed25516")
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 270.51 129.54 0)
+		(at 273.05 139.7 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "4d4db25b-67d8-4d96-be34-a8746d9a5921")
+		(uuid "ad782f9e-79d7-40fb-99b4-f168098b2343")
 		(property "Reference" "#PWR40"
-			(at 270.51 129.54 0)
+			(at 273.05 139.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8499,7 +9025,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 270.51 134.62 0)
+			(at 273.05 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8507,7 +9033,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 270.51 129.54 0)
+			(at 273.05 139.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8516,7 +9042,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 270.51 129.54 0)
+			(at 273.05 139.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8525,7 +9051,7 @@
 			)
 		)
 		(property "Description" "Power symbol"
-			(at 270.51 129.54 0)
+			(at 273.05 139.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8534,7 +9060,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "80fc1a30-c8b8-4fa6-9568-156ba1e30c3f")
+			(uuid "ee6834f9-fac2-4b7e-b500-07dcd087c2bc")
 		)
 		(instances
 			(project "struna_main_v2"
@@ -8545,27 +9071,1592 @@
 			)
 		)
 	)
-	(text "IN/TRIG = GND → I2C, VDD = +BATT"
+	(text "IMU на сателита: 0x6A"
 		(exclude_from_sim no)
-		(at 217.17 160.02 0)
+		(at 13.97 86.36 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "0d259afd-07be-497f-8e4f-1f30c6a0b3d8")
+		(uuid "db4439fc-72b3-4370-b8ef-42f295c29b99")
+	)
+	(text "4 SCL, 5 INT_S"
+		(exclude_from_sim no)
+		(at 13.97 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8c40e8fd-c394-40d2-9196-8df50e30990a")
+	)
+	(text "1 3V3, 2 GND, 3 SDA,"
+		(exclude_from_sim no)
+		(at 13.97 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9d0b0f6c-2680-417e-a26c-2a246f8d3b44")
+	)
+	(text "R1, R2 – pull-up за I2C"
+		(exclude_from_sim no)
+		(at 54.61 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2343c2b5-6b1e-4804-b22c-59792f7ace77")
+	)
+	(text "SA0 = 3V3 → адрес 0x6B, CS = 3V3 → I2C"
+		(exclude_from_sim no)
+		(at 166.37 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "55261a3f-c4b5-46d8-87d4-525b7698670c")
+	)
+	(text "C1 – Vdd (пин 8), C2 – Vdd_IO (пин 5)"
+		(exclude_from_sim no)
+		(at 166.37 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2b44a5c5-ef1f-4755-a812-903165c91187")
+	)
+	(text "J2 – LiPo батерия 3.7 V"
+		(exclude_from_sim no)
+		(at 13.97 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "177a2440-0fab-416a-9e94-5a3f32821337")
+	)
+	(text "PWR_FLAG – само за ERC"
+		(exclude_from_sim no)
+		(at 13.97 161.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "327fcda9-d92e-4053-980b-b065f3ed3df9")
+	)
+	(text "Пин 1 = ПЛЮС! Провери го"
+		(exclude_from_sim no)
+		(at 13.97 158.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "64d7fcfa-6288-4fd0-96cf-1321009bdfb5")
+	)
+	(text "SPI: D7 = CS, D8 = SCK, D9 = MISO, D10 = MOSI"
+		(exclude_from_sim no)
+		(at 54.61 161.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b737b860-a7a8-413a-861e-52f0cf563c9c")
+	)
+	(text "C3 – VCC (пин 8), R3–R5 – pull-up за /CS, /WP, /HOLD"
+		(exclude_from_sim no)
+		(at 54.61 158.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0ce74ab0-f78d-47db-8cf3-093bc7ebf9ec")
+	)
+	(text "IN/TRIG = GND → I2C, VDD = +BATT"
+		(exclude_from_sim no)
+		(at 227.33 161.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dd34c319-5905-45c7-8583-e7e765d11894")
 	)
 	(text "C4 – REG (пин 1), C5 – VDD (пин 10)"
 		(exclude_from_sim no)
-		(at 217.17 157.48 0)
+		(at 227.33 158.75 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "0a64a085-0234-4194-82c0-dca8b18574fc")
+		(uuid "f9840b03-7c3c-4da0-ba0f-33d427bc93cc")
+	)
+	(wire
+		(pts
+			(xy 224.79 124.46) (xy 200.66 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16218e05-fcd6-408c-b623-c032252f49f5")
+	)
+	(label "SCL"
+		(at 205.74 124.46 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ca8ef812-2f51-4811-acfb-e8011226587c")
+	)
+	(wire
+		(pts
+			(xy 222.25 127) (xy 200.66 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06b74f6c-b73b-4ca6-b69c-c7287e8961df")
+	)
+	(label "SDA"
+		(at 205.74 127 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "eca9794d-e963-487d-8c74-67fa7e75eb4b")
+	)
+	(wire
+		(pts
+			(xy 85.09 54.61) (xy 80.01 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d0ae8c8-4b5a-4516-b7dd-b8e2c57fdf3f")
+	)
+	(wire
+		(pts
+			(xy 80.01 54.61) (xy 80.01 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "912f5700-b13e-4e76-9264-7aaf1ef99527")
+	)
+	(wire
+		(pts
+			(xy 80.01 96.52) (xy 214.63 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "359543d5-43b9-4ce3-9b6c-e898d4065ebe")
+	)
+	(wire
+		(pts
+			(xy 214.63 96.52) (xy 214.63 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e97bf09-fbe1-4409-9e06-ee0b8a8a69e1")
+	)
+	(wire
+		(pts
+			(xy 214.63 134.62) (xy 200.66 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ed0235e-3593-4768-87ce-8b5aaa2cd08c")
+	)
+	(label "INT_F"
+		(at 90.17 96.52 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ee353c84-f140-42ef-bc5e-2bd9316cb605")
+	)
+	(label "INT_F"
+		(at 214.63 119.38 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ce12799d-3918-4bec-8c24-08e19f02f6d7")
+	)
+	(wire
+		(pts
+			(xy 85.09 58.42) (xy 82.55 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "269abc44-177f-4118-aadc-e73dd042f52a")
+	)
+	(wire
+		(pts
+			(xy 82.55 58.42) (xy 82.55 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c49f226-96ba-4c81-887d-a2411c1ddddd")
+	)
+	(wire
+		(pts
+			(xy 82.55 93.98) (xy 217.17 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "302145fc-9256-464b-b924-6312e059c49d")
+	)
+	(wire
+		(pts
+			(xy 217.17 93.98) (xy 217.17 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "651c58ef-c4bd-4b3f-8b12-b5f3fa84b905")
+	)
+	(wire
+		(pts
+			(xy 217.17 137.16) (xy 200.66 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14405fe1-9edf-4c7a-9f21-71da27398956")
+	)
+	(label "FDC_SD"
+		(at 90.17 93.98 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fe0230f7-78c8-4adb-b064-95511360c4e8")
+	)
+	(label "FDC_SD"
+		(at 201.93 137.16 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "60f138cc-41db-4b00-b4d6-d838accae94f")
+	)
+	(wire
+		(pts
+			(xy 200.66 129.54) (xy 203.2 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33106712-3ed9-434c-b611-70a972d99e0f")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 203.2 129.54 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "ec1b5130-1aea-43b1-a0c4-8d63059fccf2")
+		(property "Reference" "#PWR41"
+			(at 203.2 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 208.28 129.54 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 203.2 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 203.2 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol"
+			(at 203.2 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "96888079-8b0f-4066-96ab-564e94dbf6db")
+		)
+		(instances
+			(project "struna_main_v2"
+				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
+					(reference "#PWR41")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 200.66 132.08) (xy 203.2 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aef59a41-6d8f-4dc7-bc6d-f9fc4e0ccea7")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 203.2 132.08 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "dfd615b3-f4cd-4fe9-ac95-1e3e3e330e77")
+		(property "Reference" "#PWR42"
+			(at 203.2 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 208.28 132.08 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 203.2 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 203.2 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol"
+			(at 203.2 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "81869cfa-7f40-4685-9fb0-cb8cefd82cc9")
+		)
+		(instances
+			(project "struna_main_v2"
+				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
+					(reference "#PWR42")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 200.66 142.24) (xy 203.2 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd3b2d0b-9745-478a-af9e-aca7cc43042a")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 203.2 142.24 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "8bd1f26b-e2df-44fe-a6da-862b15499799")
+		(property "Reference" "#PWR43"
+			(at 203.2 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 208.28 142.24 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 203.2 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 203.2 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol"
+			(at 203.2 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8ba0bae6-03d9-4845-acc2-c8fb82fc8c43")
+		)
+		(instances
+			(project "struna_main_v2"
+				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
+					(reference "#PWR43")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 200.66 139.7) (xy 203.2 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88f504aa-ea72-492c-8369-1dbb1dd75d22")
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 203.2 139.7 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "043a3234-6758-4228-8a87-39feecd9482e")
+		(property "Reference" "#PWR44"
+			(at 203.2 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 209.04 139.7 270)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 203.2 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 203.2 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol"
+			(at 203.2 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "44ddf969-0228-4a25-ad88-dba5f434d58e")
+		)
+		(instances
+			(project "struna_main_v2"
+				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
+					(reference "#PWR44")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(no_connect
+		(at 177.8 137.16)
+		(uuid "e6e61d0f-a827-47ed-93bd-82011ece4441")
+	)
+	(no_connect
+		(at 177.8 134.62)
+		(uuid "10cd3111-ef5f-46ce-9c7b-6b80c6088502")
+	)
+	(no_connect
+		(at 177.8 132.08)
+		(uuid "7a5ed520-3946-4b55-b85f-aa0000fabc08")
+	)
+	(no_connect
+		(at 177.8 129.54)
+		(uuid "3c922966-9271-4547-9e29-eebd45d6fb58")
+	)
+	(no_connect
+		(at 177.8 127)
+		(uuid "f2982313-5cb5-49fb-8f75-9806e76bc3f4")
+	)
+	(no_connect
+		(at 177.8 124.46)
+		(uuid "75bd22f4-aea1-49f8-acc6-0dc1df32af90")
+	)
+	(no_connect
+		(at 123.19 46.99)
+		(uuid "52b3d923-4110-49f9-9f40-d6afaba0dc57")
+	)
+	(no_connect
+		(at 99.06 39.37)
+		(uuid "ed5087a6-1a86-4401-9b35-651689d02551")
+	)
+	(no_connect
+		(at 102.87 39.37)
+		(uuid "f28f18a4-60af-4e2c-869c-6267cba45cca")
+	)
+	(no_connect
+		(at 106.68 39.37)
+		(uuid "794cb371-0724-49bc-8547-41fc9ab6a31c")
+	)
+	(no_connect
+		(at 106.68 76.2)
+		(uuid "56d97dc4-e070-4e32-99ca-5927df4842b5")
+	)
+	(no_connect
+		(at 110.49 76.2)
+		(uuid "a729b536-800d-400a-8a93-b83ded5d6f2a")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 201.93 113.03 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "590238ad-c6ee-4345-8f16-5854187bd3d9")
+		(property "Reference" "C7"
+			(at 204.47 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 204.47 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 201.93 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 201.93 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 201.93 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "36b127bb-3c8d-48a2-80c1-e57b6fa7a220")
+		)
+		(pin "2"
+			(uuid "29d90f1a-1646-4866-a5b3-ea621a40b307")
+		)
+		(instances
+			(project "struna_main_v2"
+				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 201.93 109.22 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "ff2073b0-a45b-4c65-a5f7-a4dbf3c66916")
+		(property "Reference" "#PWR45"
+			(at 201.93 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 201.93 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 201.93 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 201.93 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol"
+			(at 201.93 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d0fa603a-1409-417b-bb22-4c744a015436")
+		)
+		(instances
+			(project "struna_main_v2"
+				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
+					(reference "#PWR45")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 201.93 116.84 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "3cca40eb-0b79-431b-84b1-4b1e66343093")
+		(property "Reference" "#PWR46"
+			(at 201.93 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 201.93 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 201.93 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 201.93 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol"
+			(at 201.93 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "737febc8-b816-462e-95a7-21c4a98711f8")
+		)
+		(instances
+			(project "struna_main_v2"
+				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
+					(reference "#PWR46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 168.91 113.03 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "900843b1-d83c-444b-9b69-643153465caf")
+		(property "Reference" "C8"
+			(at 171.45 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 171.45 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 168.91 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 168.91 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 168.91 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0dfe82b1-2788-42df-9da2-c9b5177456fa")
+		)
+		(pin "2"
+			(uuid "0a33c756-118a-4e6b-9a7f-911539127509")
+		)
+		(instances
+			(project "struna_main_v2"
+				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
+					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 168.91 109.22 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "323ac26a-2c58-4a4b-aeb9-049dcd70789f")
+		(property "Reference" "#PWR47"
+			(at 168.91 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 168.91 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 168.91 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 168.91 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol"
+			(at 168.91 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "36dc5d3c-fa7d-4421-a02d-4669d99840c8")
+		)
+		(instances
+			(project "struna_main_v2"
+				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
+					(reference "#PWR47")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 168.91 116.84) (xy 168.91 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d3f6f71-a911-4931-a6ad-bf31a343ca5a")
+	)
+	(wire
+		(pts
+			(xy 177.8 121.92) (xy 168.91 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36ab2816-27ed-4b61-8c57-366639a5f7c1")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 168.91 121.92 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "b6460ba8-b4ca-41d7-aa32-bcf609e3777d")
+		(property "Reference" "#PWR48"
+			(at 168.91 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 168.91 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 168.91 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 168.91 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol"
+			(at 168.91 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f90b182a-0289-4476-8065-2cb994334e86")
+		)
+		(instances
+			(project "struna_main_v2"
+				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
+					(reference "#PWR48")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(junction
+		(at 168.91 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4fa318d4-5882-4925-8f3f-2c9c38ec163d")
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 167.64 153.67 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1b58ec7f-5ee5-4a5a-9f05-2246f53aea24")
+		(property "Reference" "J4"
+			(at 167.64 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Сензор"
+			(at 168.91 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_SH_SM03B-SRSS-TB_1x03-1MP_P1.00mm_Horizontal"
+			(at 167.64 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 167.64 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 167.64 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "54428821-947c-49b4-b5ea-f04b0ade9301")
+		)
+		(pin "2"
+			(uuid "8246836c-efca-4169-8a8b-c72e4a4839af")
+		)
+		(pin "3"
+			(uuid "c146c0e9-fd34-4a03-b366-19389eaa8bb0")
+		)
+		(instances
+			(project "struna_main_v2"
+				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 177.8 142.24) (xy 177.8 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7defe389-ff62-4d31-b9c6-1e5f63681105")
+	)
+	(wire
+		(pts
+			(xy 177.8 142.24) (xy 177.8 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3319efa-1c20-4e07-92bd-5d6e24ea6029")
+	)
+	(wire
+		(pts
+			(xy 172.72 151.13) (xy 177.8 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9468aa35-4c8f-4b7a-8abb-95d5f186c622")
+	)
+	(wire
+		(pts
+			(xy 177.8 151.13) (xy 184.15 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de2c7fc2-541d-4553-893e-20663d5c1bf1")
+	)
+	(wire
+		(pts
+			(xy 184.15 151.13) (xy 196.85 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "750f1869-3b4c-4f15-a866-7ca705588bde")
+	)
+	(wire
+		(pts
+			(xy 177.8 139.7) (xy 175.26 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7844f628-8ac9-47fc-8b63-00385bbd4193")
+	)
+	(wire
+		(pts
+			(xy 175.26 139.7) (xy 175.26 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f251fd80-6a39-409d-a853-fa64c1605427")
+	)
+	(wire
+		(pts
+			(xy 175.26 153.67) (xy 175.26 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47e0ade0-2f9e-477b-9016-df2295cc6576")
+	)
+	(wire
+		(pts
+			(xy 175.26 158.75) (xy 184.15 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1b4d4bd-f49a-430a-a984-4dd4967af7cd")
+	)
+	(wire
+		(pts
+			(xy 184.15 158.75) (xy 196.85 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6501521-604e-42c7-9098-1775416bc45d")
+	)
+	(wire
+		(pts
+			(xy 172.72 153.67) (xy 175.26 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2f37d78-e31d-4469-aeda-3912bb77db6f")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 172.72 156.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "f839fc9d-a9e7-4c1a-890f-d61a0bd7a25d")
+		(property "Reference" "#PWR49"
+			(at 172.72 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 172.72 161.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 172.72 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 172.72 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol"
+			(at 172.72 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6b44fd37-c153-4ec6-9b81-985c49c3f1ae")
+		)
+		(instances
+			(project "struna_main_v2"
+				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
+					(reference "#PWR49")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 184.15 154.94 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "09524aa7-44f2-4bff-8033-f72a45e0b409")
+		(property "Reference" "C6"
+			(at 186.69 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "33pF"
+			(at 186.69 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 184.15 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 184.15 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 184.15 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3d76d003-3729-40d8-b554-3b468fea5576")
+		)
+		(pin "2"
+			(uuid "a464a0b5-2113-4484-890a-cb403c64dcd6")
+		)
+		(instances
+			(project "struna_main_v2"
+				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:L")
+		(at 196.85 154.94 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "151f9b39-b759-4d23-979e-4b76cf423ae4")
+		(property "Reference" "L1"
+			(at 199.39 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "18uH"
+			(at 199.39 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_1210_3225Metric"
+			(at 196.85 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 196.85 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 196.85 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "39bbc550-1c26-43eb-bda1-ea5a6cb76e45")
+		)
+		(pin "2"
+			(uuid "deca0efe-ed34-4c37-b424-4f356b32f8bb")
+		)
+		(instances
+			(project "struna_main_v2"
+				(path "/e635823c-5b0f-431e-b602-8525af6cbedf"
+					(reference "L1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "IN0A"
+		(at 191.77 151.13 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "944fda00-1cc5-4e1a-9bcc-f85e2117660c")
+	)
+	(label "IN0B"
+		(at 191.77 158.75 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "97351532-a484-4c3c-9334-023ba118f6b8")
+	)
+	(rectangle
+		(start 53.34 168.91)
+		(end 160.02 191.77)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "be7dd8f3-348d-4691-b79d-aa390b1f7003")
+	)
+	(text "Бележки – сензор за разтягане"
+		(exclude_from_sim no)
+		(at 54.61 172.72 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "08aeec5d-33cf-48a2-988f-3d3200f75e86")
+	)
+	(text "J4: 1 – IN0A, 2 – IN0B (двата електрода), 3 – GND (екран)"
+		(exclude_from_sim no)
+		(at 54.61 189.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "73b2b151-9b59-4baa-95b3-60c730b40552")
+	)
+	(text "C7, C8 – VDD (пин 7). Канали 1–3 не се използват"
+		(exclude_from_sim no)
+		(at 54.61 186.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b02f532a-6e50-4271-a5fa-3d0298a65647")
+	)
+	(text "L1 + C6 – трептящ кръг, C6 – C0G/NP0. Стойностите да се проверят със сензора"
+		(exclude_from_sim no)
+		(at 54.61 184.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bddd3bd1-c251-4bcd-acd2-96e20ec05641")
+	)
+	(text "INT_F (D2) – нови данни, FDC_SD (D3) – изключване при 1"
+		(exclude_from_sim no)
+		(at 54.61 181.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d0d3f68c-44bd-4907-8672-cb2316c2fef9")
+	)
+	(text "FDC2214: I2C адрес 0x2A (ADDR = GND), вътрешен такт (CLKIN = GND)"
+		(exclude_from_sim no)
+		(at 54.61 179.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c20ecd7a-656a-4ea5-a78d-18f67ed34178")
 	)
 	(sheet_instances
 		(path "/"
