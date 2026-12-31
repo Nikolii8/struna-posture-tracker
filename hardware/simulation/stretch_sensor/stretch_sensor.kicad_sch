@@ -1,181 +1,569 @@
-(kicad_sch (version 20250114) (generator "eeschema") (generator_version "9.0") (uuid "d1af529e-29bb-48a0-becb-7a00999bb3f7") (paper "A4") (title_block (title "Симулация: сензор за разтягане") (date "2026-12-31") (company "ТУЕС – дипломна работа") (comment 1 "Никол Иванова")) (lib_symbols (symbol "Simulation_SPICE:VSIN"
-		(pin_numbers
-			(hide yes)
-		)
-		(pin_names
-			(offset 0.0254)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(property "Reference" "V"
-			(at 2.54 2.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "VSIN"
-			(at 2.54 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "d1af529e-29bb-48a0-becb-7a00999bb3f7")
+	(paper "A4")
+	(title_block
+		(title "Симулация: сензор за разтягане")
+		(date "2026-12-31")
+		(company "ТУЕС – дипломна работа")
+		(comment 1 "Никол Иванова")
+	)
+	(lib_symbols
+		(symbol "Device:C"
+			(pin_numbers
 				(hide yes)
 			)
-		)
-		(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec_Independent_Sources_for"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
 				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:L"
+			(pin_numbers
 				(hide yes)
 			)
-		)
-		(property "Description" "Voltage source, sinusoidal"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+			(pin_names
+				(offset 1.016)
 				(hide yes)
 			)
-		)
-		(property "Sim.Pins" "1=+ 2=-"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Params" "dc=0 ampl=1 f=1k ac=1"
-			(at 2.54 -2.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Sim.Type" "SIN"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" "V"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "ki_keywords" "simulation ac vac"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(symbol "VSIN_0_0"
-			(arc
-				(start -1.27 0)
-				(mid -0.635 0.6323)
-				(end 0 0)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start 1.27 0)
-				(mid 0.635 -0.6323)
-				(end 0 0)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(text "+"
-				(at 0 1.905 0)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "L"
+				(at -1.27 0 90)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-		)
-		(symbol "VSIN_0_1"
-			(circle
-				(center 0 0)
-				(radius 2.54)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-		)
-		(symbol "VSIN_1_1"
-			(pin passive line
-				(at 0 5.08 270)
-				(length 2.54)
-				(name "~"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
+			(property "Value" "L"
+				(at 1.905 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
 					)
 				)
 			)
-			(pin passive line
-				(at 0 -5.08 90)
-				(length 2.54)
-				(name "~"
-					(effects
-						(font
-							(size 1.27 1.27)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Inductor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "inductor choke coil reactor magnetic"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "L_0_1"
+				(arc
+					(start 0 2.54)
+					(mid 0.6323 1.905)
+					(end 0 1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 1.27)
+					(mid 0.6323 0.635)
+					(end 0 0)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 0)
+					(mid 0.6323 -0.635)
+					(end 0 -1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -1.27)
+					(mid 0.6323 -1.905)
+					(end 0 -2.54)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "L_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
 						)
 					)
 				)
-				(number "2"
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Simulation_SPICE:VSIN"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.0254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "V"
+				(at 2.54 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "VSIN"
+				(at 2.54 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec_Independent_Sources_for"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Voltage source, sinusoidal"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Sim.Pins" "1=+ 2=-"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Sim.Params" "dc=0 ampl=1 f=1k ac=1"
+				(at 2.54 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Sim.Type" "SIN"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Sim.Device" "V"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "simulation ac vac"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "VSIN_0_0"
+				(arc
+					(start -1.27 0)
+					(mid -0.635 0.6323)
+					(end 0 0)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.27 0)
+					(mid 0.635 -0.6323)
+					(end 0 0)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "+"
+					(at 0 1.905 0)
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -183,304 +571,658 @@
 					)
 				)
 			)
+			(symbol "VSIN_0_1"
+				(circle
+					(center 0 0)
+					(radius 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "VSIN_1_1"
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
 		)
-		(embedded_fonts no)
-	) (symbol "Device:R"
-		(pin_numbers
-			(hide yes)
+		(symbol "power:GND"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
 		)
-		(pin_names
-			(offset 0)
+	)
+	(text "C6 от схемата"
+		(exclude_from_sim yes)
+		(at 106.7 118.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
 		)
+		(uuid "7237a465-2737-46fd-97e2-cafd2949ca7b")
+	)
+	(text "STRUNA – резонанс на сензора за разтягане"
+		(exclude_from_sim yes)
+		(at 50.8 43.18 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "736e8dbd-f1ae-45c3-84d7-1473942f0341")
+	)
+	(text "сензор"
+		(exclude_from_sim yes)
+		(at 129.5 77.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "796e9a68-4192-4500-82dc-b7b9ac640abd")
+	)
+	(text "V1 минава през честоти от 3.5 до 4.4 MHz. R = 22k е връзката към източника."
+		(exclude_from_sim yes)
+		(at 50.8 143.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8b45e534-47ea-4b18-a111-4b1d055f7cb6")
+	)
+	(text "Отпуснат сензор: 53 pF"
+		(exclude_from_sim yes)
+		(at 91.44 55.88 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "9b72df1e-23ff-4cd5-ad41-02389b6942ca")
+	)
+	(text ".ac lin 2000 3.5Meg 4.4Meg"
+		(exclude_from_sim no)
+		(at 50.8 137.16 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+			)
+			(justify left bottom)
+		)
+		(uuid "9e2287ac-042f-4a14-ad95-181b6be37505")
+	)
+	(text "Разтегнат с 20%: 63.6 pF"
+		(exclude_from_sim yes)
+		(at 91.44 96.52 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "be280397-6315-441a-82a5-98f1e87721bf")
+	)
+	(text "C6 от схемата"
+		(exclude_from_sim yes)
+		(at 106.7 77.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d06e74a0-14ad-4e16-bb9e-07dc15807ce1")
+	)
+	(text "сензор"
+		(exclude_from_sim yes)
+		(at 129.5 118.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d5018cfe-f555-4c2f-88c8-f62defa59047")
+	)
+	(junction
+		(at 132.08 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0e2f298e-33b7-41e6-ac30-7dc0ed35b373")
+	)
+	(junction
+		(at 91.44 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "338c98a1-ee0d-4188-a40b-aa0c8285d433")
+	)
+	(junction
+		(at 111.76 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4138336c-4a89-4cd6-bf01-427c043c679a")
+	)
+	(junction
+		(at 111.76 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "43863933-f2f2-41fd-abae-cc2a4999055c")
+	)
+	(junction
+		(at 91.44 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5bf2b6a4-dde2-4db3-9632-319fb00aea56")
+	)
+	(junction
+		(at 111.76 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "82d52aaa-1447-49b9-b034-22361c786231")
+	)
+	(junction
+		(at 111.76 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9c4c43e4-75a8-4ad9-b770-f6aaf40da417")
+	)
+	(junction
+		(at 132.08 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ca61f6ee-5df6-4b5d-8c0a-fa0257adfa64")
+	)
+	(junction
+		(at 50.8 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dd16526d-78a8-4885-90ba-618bf5c1a6c7")
+	)
+	(wire
+		(pts
+			(xy 132.08 60.96) (xy 139.7 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ffa3751-0ac6-466a-9973-8a0a75c18360")
+	)
+	(wire
+		(pts
+			(xy 91.44 101.6) (xy 111.76 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "118332dd-ccb2-4eb8-8e15-5bf38165808b")
+	)
+	(wire
+		(pts
+			(xy 50.8 86.36) (xy 50.8 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2450701e-417f-40ec-a2f1-463a73b204af")
+	)
+	(wire
+		(pts
+			(xy 77.47 60.96) (xy 91.44 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b8ffd51-2bb7-4ef4-9a61-9965c724f35c")
+	)
+	(wire
+		(pts
+			(xy 111.76 71.12) (xy 111.76 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33d03b04-4402-4edd-b553-b898f08468e8")
+	)
+	(wire
+		(pts
+			(xy 111.76 73.66) (xy 132.08 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47b85c31-d242-46bd-b29e-73446c543ee5")
+	)
+	(wire
+		(pts
+			(xy 91.44 60.96) (xy 111.76 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "532bec54-3354-49ba-91b5-13abdef67e18")
+	)
+	(wire
+		(pts
+			(xy 50.8 71.12) (xy 50.8 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "534898fc-c0b0-4059-9509-648f56ec6d5f")
+	)
+	(wire
+		(pts
+			(xy 91.44 111.76) (xy 91.44 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59830c86-f648-47a4-8d46-5be927027f70")
+	)
+	(wire
+		(pts
+			(xy 50.8 71.12) (xy 63.5 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c31c6f9-31e5-4efe-b453-bbed72d16667")
+	)
+	(wire
+		(pts
+			(xy 132.08 71.12) (xy 132.08 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "646534b0-e12b-41c9-8459-725dc1e3d0fb")
+	)
+	(wire
+		(pts
+			(xy 50.8 60.96) (xy 50.8 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ec2044f-b1c6-42ea-8131-4ae35b32fae8")
+	)
+	(wire
+		(pts
+			(xy 111.76 111.76) (xy 111.76 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7704d483-1e4b-4ff8-ac09-21f0d1aa29ba")
+	)
+	(wire
+		(pts
+			(xy 63.5 101.6) (xy 69.85 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ff5d042-dccd-4219-9798-bb73f3fb5aa7")
+	)
+	(wire
+		(pts
+			(xy 111.76 101.6) (xy 132.08 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80b14a29-7e6c-4f72-b106-e1a6d913c985")
+	)
+	(wire
+		(pts
+			(xy 132.08 101.6) (xy 132.08 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83504ab2-394c-439a-8c55-4cac0c459a73")
+	)
+	(wire
+		(pts
+			(xy 132.08 101.6) (xy 139.7 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88f05ed7-50ec-4e36-9530-23df977eefcd")
+	)
+	(wire
+		(pts
+			(xy 77.47 101.6) (xy 91.44 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8da93614-2fe7-401a-ba99-6d2baa93d69e")
+	)
+	(wire
+		(pts
+			(xy 91.44 60.96) (xy 91.44 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "936655eb-3edb-4691-a0ce-73751b2c4d8d")
+	)
+	(wire
+		(pts
+			(xy 50.8 60.96) (xy 69.85 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98ef4039-a506-458a-91a6-df20b4038a9e")
+	)
+	(wire
+		(pts
+			(xy 91.44 73.66) (xy 111.76 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4cf0038-8836-439e-9f49-a391d0d9a50f")
+	)
+	(wire
+		(pts
+			(xy 91.44 114.3) (xy 111.76 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b38ab7e1-089d-4e06-b1d0-121fe61821e0")
+	)
+	(wire
+		(pts
+			(xy 111.76 60.96) (xy 111.76 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6db0e34-3d2e-45ed-a6bc-00bb3a4f6b45")
+	)
+	(wire
+		(pts
+			(xy 63.5 71.12) (xy 63.5 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb51f60a-9682-4f93-ad47-15961b874c11")
+	)
+	(wire
+		(pts
+			(xy 111.76 60.96) (xy 132.08 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6a6c815-1bae-412a-a296-bf9c05940d12")
+	)
+	(wire
+		(pts
+			(xy 132.08 111.76) (xy 132.08 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb536b7f-9c50-40c8-8e8a-0442346d910b")
+	)
+	(wire
+		(pts
+			(xy 91.44 71.12) (xy 91.44 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc5e04cf-09a6-494c-90d7-33bf2e36fe08")
+	)
+	(wire
+		(pts
+			(xy 111.76 101.6) (xy 111.76 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf95251f-0b63-486b-a08d-cd91d4a39a8c")
+	)
+	(wire
+		(pts
+			(xy 111.76 114.3) (xy 132.08 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6ac73da-8af7-46e6-84ae-1dd3b25b437d")
+	)
+	(wire
+		(pts
+			(xy 132.08 60.96) (xy 132.08 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d946ad2b-6733-4d94-9d42-a0d7311a83c1")
+	)
+	(wire
+		(pts
+			(xy 91.44 101.6) (xy 91.44 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e37ffa9b-16d8-428d-87ee-00170b6b97b3")
+	)
+	(label "OTPUSNAT"
+		(at 139.7 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bb898447-c168-4426-a2aa-793f9d726a71")
+	)
+	(label "RAZTEGNAT"
+		(at 139.7 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e3d45916-b3cf-426d-a9ea-5eb7df66ded1")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 111.76 107.95 0)
+		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(property "Reference" "R"
-			(at 2.032 0 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "R"
-			(at 0 0 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at -1.778 0 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_keywords" "R res resistor"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_fp_filters" "R_*"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(symbol "R_0_1"
-			(rectangle
-				(start -1.016 -2.54)
-				(end 1.016 2.54)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-		)
-		(symbol "R_1_1"
-			(pin passive line
-				(at 0 3.81 270)
-				(length 1.27)
-				(name "~"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -3.81 90)
-				(length 1.27)
-				(name "~"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(embedded_fonts no)
-	) (symbol "Device:L"
-		(pin_numbers
-			(hide yes)
-		)
-		(pin_names
-			(offset 1.016)
-			(hide yes)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(property "Reference" "L"
-			(at -1.27 0 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "L"
-			(at 1.905 0 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Inductor"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_keywords" "inductor choke coil reactor magnetic"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(symbol "L_0_1"
-			(arc
-				(start 0 2.54)
-				(mid 0.6323 1.905)
-				(end 0 1.27)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start 0 1.27)
-				(mid 0.6323 0.635)
-				(end 0 0)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start 0 0)
-				(mid 0.6323 -0.635)
-				(end 0 -1.27)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start 0 -1.27)
-				(mid 0.6323 -1.905)
-				(end 0 -2.54)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-		)
-		(symbol "L_1_1"
-			(pin passive line
-				(at 0 3.81 270)
-				(length 1.27)
-				(name "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -3.81 90)
-				(length 1.27)
-				(name "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(embedded_fonts no)
-	) (symbol "Device:C"
-		(pin_numbers
-			(hide yes)
-		)
-		(pin_names
-			(offset 0.254)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(property "Reference" "C"
-			(at 0.635 2.54 0)
+		(dnp no)
+		(uuid "0528af7a-5020-47a5-b15e-2969ac2dd550")
+		(property "Reference" "C3"
+			(at 114.3 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -488,8 +1230,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
-			(at 0.635 -2.54 0)
+		(property "Value" "33p"
+			(at 114.3 109.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -498,146 +1240,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 0.9652 -3.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_keywords" "cap capacitor"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(symbol "C_0_1"
-			(polyline
-				(pts
-					(xy -2.032 0.762) (xy 2.032 0.762)
-				)
-				(stroke
-					(width 0.508)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.032 -0.762) (xy 2.032 -0.762)
-				)
-				(stroke
-					(width 0.508)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-		)
-		(symbol "C_1_1"
-			(pin passive line
-				(at 0 3.81 270)
-				(length 2.794)
-				(name "~"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 0 -3.81 90)
-				(length 2.794)
-				(name "~"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(embedded_fonts no)
-	) (symbol "power:GND"
-		(power)
-		(pin_numbers
-			(hide yes)
-		)
-		(pin_names
-			(offset 0)
-			(hide yes)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(property "Reference" "#PWR"
-			(at 0 -6.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 0 -3.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 0 0 0)
+			(at 111.76 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -646,7 +1249,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 111.76 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -654,8 +1257,58 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 0 0 0)
+		(property "Description" ""
+			(at 111.76 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "364d2a23-a643-46e4-9093-b422df5cbad9")
+		)
+		(pin "2"
+			(uuid "a7a8c92d-0a9c-4ec2-8f46-6052eae3c18c")
+		)
+		(instances
+			(project "stretch_sensor"
+				(path "/d1af529e-29bb-48a0-becb-7a00999bb3f7"
+					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 91.44 114.3 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "16b06ebf-924e-42d9-93ba-6ee8e8b9d9f4")
+		(property "Reference" "#PWR02"
+			(at 91.44 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 91.44 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 91.44 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -663,8 +1316,8 @@
 				(hide yes)
 			)
 		)
-		(property "ki_keywords" "global power"
-			(at 0 0 0)
+		(property "Datasheet" ""
+			(at 91.44 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -672,101 +1325,736 @@
 				(hide yes)
 			)
 		)
-		(symbol "GND_0_1"
-			(polyline
-				(pts
-					(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
+		(property "Description" ""
+			(at 91.44 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
-		(symbol "GND_1_1"
-			(pin power_in line
-				(at 0 0 270)
-				(length 0)
-				(name "~"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
+		(pin "1"
+			(uuid "3e422874-19e2-4459-9b31-f8659f5cce94")
+		)
+		(instances
+			(project "stretch_sensor"
+				(path "/d1af529e-29bb-48a0-becb-7a00999bb3f7"
+					(reference "#PWR02")
+					(unit 1)
 				)
 			)
 		)
-		(embedded_fonts no)
-	)) (symbol (lib_id "Device:R") (at 73.66 60.96 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e857361b-5c66-4997-9c2e-abfef547db4d") (property "Reference" "R1" (at 73.66 55.88 90) (effects (font (size 1.27 1.27))))(property "Value" "22k" (at 73.66 58.42 90) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 73.66 60.96 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 73.66 60.96 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "a5c5cac9-bef7-4392-89aa-8c7db046f9e7"))(pin "2" (uuid "11b483e9-7466-40f0-b2d1-a819e7197746")) (instances (project "stretch_sensor" (path "/d1af529e-29bb-48a0-becb-7a00999bb3f7" (reference "R1") (unit 1)))))
-(wire (pts (xy 50.8 60.96) (xy 69.85 60.96)) (stroke (width 0) (type default)) (uuid "98ef4039-a506-458a-91a6-df20b4038a9e"))
-(wire (pts (xy 77.47 60.96) (xy 91.44 60.96)) (stroke (width 0) (type default)) (uuid "2b8ffd51-2bb7-4ef4-9a61-9965c724f35c"))
-(wire (pts (xy 91.44 60.96) (xy 111.76 60.96)) (stroke (width 0) (type default)) (uuid "532bec54-3354-49ba-91b5-13abdef67e18"))
-(wire (pts (xy 111.76 60.96) (xy 132.08 60.96)) (stroke (width 0) (type default)) (uuid "c6a6c815-1bae-412a-a296-bf9c05940d12"))
-(wire (pts (xy 132.08 60.96) (xy 139.7 60.96)) (stroke (width 0) (type default)) (uuid "0ffa3751-0ac6-466a-9973-8a0a75c18360"))
-(symbol (lib_id "Device:L") (at 91.44 67.31 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "95877817-fd50-4415-8b33-4df8776e1e63") (property "Reference" "L1" (at 93.98 66.04 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "18u" (at 93.98 68.58 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "" (at 91.44 67.31 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 91.44 67.31 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "1e1642e7-7c6e-4ee5-b6c4-bb3a1533d816"))(pin "2" (uuid "1ad01155-11c3-47e2-88f0-cfdf7220227c")) (instances (project "stretch_sensor" (path "/d1af529e-29bb-48a0-becb-7a00999bb3f7" (reference "L1") (unit 1)))))
-(wire (pts (xy 91.44 60.96) (xy 91.44 63.5)) (stroke (width 0) (type default)) (uuid "936655eb-3edb-4691-a0ce-73751b2c4d8d"))
-(wire (pts (xy 91.44 71.12) (xy 91.44 73.66)) (stroke (width 0) (type default)) (uuid "cc5e04cf-09a6-494c-90d7-33bf2e36fe08"))
-(junction (at 91.44 60.96) (diameter 0) (color 0 0 0 0) (uuid "338c98a1-ee0d-4188-a40b-aa0c8285d433"))
-(symbol (lib_id "Device:C") (at 111.76 67.31 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7f651b60-c245-4319-9f70-82a6f62b8022") (property "Reference" "C1" (at 114.30000000000001 66.04 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "33p" (at 114.30000000000001 68.58 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "" (at 111.76 67.31 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 111.76 67.31 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "c09dba84-fe30-4cfa-8699-d858a334ac2c"))(pin "2" (uuid "f652c444-1efd-4848-a993-9670e072a161")) (instances (project "stretch_sensor" (path "/d1af529e-29bb-48a0-becb-7a00999bb3f7" (reference "C1") (unit 1)))))
-(wire (pts (xy 111.76 60.96) (xy 111.76 63.5)) (stroke (width 0) (type default)) (uuid "b6db0e34-3d2e-45ed-a6bc-00bb3a4f6b45"))
-(wire (pts (xy 111.76 71.12) (xy 111.76 73.66)) (stroke (width 0) (type default)) (uuid "33d03b04-4402-4edd-b553-b898f08468e8"))
-(junction (at 111.76 60.96) (diameter 0) (color 0 0 0 0) (uuid "9c4c43e4-75a8-4ad9-b770-f6aaf40da417"))
-(symbol (lib_id "Device:C") (at 132.08 67.31 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "f4d40641-a810-43e3-a7ef-0dbbdfe602f1") (property "Reference" "C2" (at 134.62 66.04 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "53p" (at 134.62 68.58 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "" (at 132.08 67.31 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 132.08 67.31 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "33160361-0ee2-4dc9-bcd6-a01ea8eaa027"))(pin "2" (uuid "822b1461-d11a-437d-b471-e274cb1f798e")) (instances (project "stretch_sensor" (path "/d1af529e-29bb-48a0-becb-7a00999bb3f7" (reference "C2") (unit 1)))))
-(wire (pts (xy 132.08 60.96) (xy 132.08 63.5)) (stroke (width 0) (type default)) (uuid "d946ad2b-6733-4d94-9d42-a0d7311a83c1"))
-(wire (pts (xy 132.08 71.12) (xy 132.08 73.66)) (stroke (width 0) (type default)) (uuid "646534b0-e12b-41c9-8459-725dc1e3d0fb"))
-(junction (at 132.08 60.96) (diameter 0) (color 0 0 0 0) (uuid "ca61f6ee-5df6-4b5d-8c0a-fa0257adfa64"))
-(wire (pts (xy 91.44 73.66) (xy 111.76 73.66)) (stroke (width 0) (type default)) (uuid "a4cf0038-8836-439e-9f49-a391d0d9a50f"))
-(wire (pts (xy 111.76 73.66) (xy 132.08 73.66)) (stroke (width 0) (type default)) (uuid "47b85c31-d242-46bd-b29e-73446c543ee5"))
-(junction (at 111.76 73.66) (diameter 0) (color 0 0 0 0) (uuid "4138336c-4a89-4cd6-bf01-427c043c679a"))
-(symbol (lib_id "power:GND") (at 91.44 73.66 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9dd64fba-7c52-4f83-92d1-c78c4749fac0") (property "Reference" "#PWR01" (at 91.44 80.00999999999999 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))(property "Value" "GND" (at 91.44 77.47 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 91.44 73.66 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 91.44 73.66 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "d725469c-108a-4910-b29c-796ae4840950")) (instances (project "stretch_sensor" (path "/d1af529e-29bb-48a0-becb-7a00999bb3f7" (reference "#PWR01") (unit 1)))))
-(label "OTPUSNAT" (at 139.7 60.96 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "bb898447-c168-4426-a2aa-793f9d726a71"))
-(text "Отпуснат сензор: 53 pF" (exclude_from_sim yes) (at 91.44 55.88 0) (effects (font (size 1.778 1.778) (bold yes)) (justify left bottom)) (uuid "9b72df1e-23ff-4cd5-ad41-02389b6942ca"))
-(text "C6 от схемата" (exclude_from_sim yes) (at 106.7 77.46 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "d06e74a0-14ad-4e16-bb9e-07dc15807ce1"))
-(text "сензор" (exclude_from_sim yes) (at 129.5 77.46 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "796e9a68-4192-4500-82dc-b7b9ac640abd"))
-(symbol (lib_id "Device:R") (at 73.66 101.6 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e5da0af7-5638-4eff-b402-9708a779b93e") (property "Reference" "R2" (at 73.66 96.52 90) (effects (font (size 1.27 1.27))))(property "Value" "22k" (at 73.66 99.05999999999999 90) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 73.66 101.6 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 73.66 101.6 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "ce498dfd-8f2f-4374-a491-096b14284e4f"))(pin "2" (uuid "f04f06d5-3ec5-48cd-85a2-8656d8a5e31c")) (instances (project "stretch_sensor" (path "/d1af529e-29bb-48a0-becb-7a00999bb3f7" (reference "R2") (unit 1)))))
-(wire (pts (xy 63.5 101.6) (xy 69.85 101.6)) (stroke (width 0) (type default)) (uuid "7ff5d042-dccd-4219-9798-bb73f3fb5aa7"))
-(wire (pts (xy 77.47 101.6) (xy 91.44 101.6)) (stroke (width 0) (type default)) (uuid "8da93614-2fe7-401a-ba99-6d2baa93d69e"))
-(wire (pts (xy 91.44 101.6) (xy 111.76 101.6)) (stroke (width 0) (type default)) (uuid "118332dd-ccb2-4eb8-8e15-5bf38165808b"))
-(wire (pts (xy 111.76 101.6) (xy 132.08 101.6)) (stroke (width 0) (type default)) (uuid "80b14a29-7e6c-4f72-b106-e1a6d913c985"))
-(wire (pts (xy 132.08 101.6) (xy 139.7 101.6)) (stroke (width 0) (type default)) (uuid "88f05ed7-50ec-4e36-9530-23df977eefcd"))
-(symbol (lib_id "Device:L") (at 91.44 107.94999999999999 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "6734a5fd-dc12-44a0-a439-7277a0c5c74e") (property "Reference" "L2" (at 93.98 106.67999999999999 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "18u" (at 93.98 109.21999999999998 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "" (at 91.44 107.94999999999999 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 91.44 107.94999999999999 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "d9ab337c-a1e6-4009-8633-e0f319ff76dd"))(pin "2" (uuid "42a7a218-66ae-4033-a915-879a655fe67f")) (instances (project "stretch_sensor" (path "/d1af529e-29bb-48a0-becb-7a00999bb3f7" (reference "L2") (unit 1)))))
-(wire (pts (xy 91.44 101.6) (xy 91.44 104.13999999999999)) (stroke (width 0) (type default)) (uuid "e37ffa9b-16d8-428d-87ee-00170b6b97b3"))
-(wire (pts (xy 91.44 111.75999999999999) (xy 91.44 114.3)) (stroke (width 0) (type default)) (uuid "59830c86-f648-47a4-8d46-5be927027f70"))
-(junction (at 91.44 101.6) (diameter 0) (color 0 0 0 0) (uuid "5bf2b6a4-dde2-4db3-9632-319fb00aea56"))
-(symbol (lib_id "Device:C") (at 111.76 107.94999999999999 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "0528af7a-5020-47a5-b15e-2969ac2dd550") (property "Reference" "C3" (at 114.30000000000001 106.67999999999999 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "33p" (at 114.30000000000001 109.21999999999998 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "" (at 111.76 107.94999999999999 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 111.76 107.94999999999999 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "364d2a23-a643-46e4-9093-b422df5cbad9"))(pin "2" (uuid "a7a8c92d-0a9c-4ec2-8f46-6052eae3c18c")) (instances (project "stretch_sensor" (path "/d1af529e-29bb-48a0-becb-7a00999bb3f7" (reference "C3") (unit 1)))))
-(wire (pts (xy 111.76 101.6) (xy 111.76 104.13999999999999)) (stroke (width 0) (type default)) (uuid "cf95251f-0b63-486b-a08d-cd91d4a39a8c"))
-(wire (pts (xy 111.76 111.75999999999999) (xy 111.76 114.3)) (stroke (width 0) (type default)) (uuid "7704d483-1e4b-4ff8-ac09-21f0d1aa29ba"))
-(junction (at 111.76 101.6) (diameter 0) (color 0 0 0 0) (uuid "82d52aaa-1447-49b9-b034-22361c786231"))
-(symbol (lib_id "Device:C") (at 132.08 107.94999999999999 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "41977f12-5212-449b-b9f2-948d37615689") (property "Reference" "C4" (at 134.62 106.67999999999999 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "63.6p" (at 134.62 109.21999999999998 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "" (at 132.08 107.94999999999999 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 132.08 107.94999999999999 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "00fe017d-d739-4127-b8bf-6be7b9eb284d"))(pin "2" (uuid "56ffc965-b1ab-472f-8925-af86d91c8cb2")) (instances (project "stretch_sensor" (path "/d1af529e-29bb-48a0-becb-7a00999bb3f7" (reference "C4") (unit 1)))))
-(wire (pts (xy 132.08 101.6) (xy 132.08 104.13999999999999)) (stroke (width 0) (type default)) (uuid "83504ab2-394c-439a-8c55-4cac0c459a73"))
-(wire (pts (xy 132.08 111.75999999999999) (xy 132.08 114.3)) (stroke (width 0) (type default)) (uuid "cb536b7f-9c50-40c8-8e8a-0442346d910b"))
-(junction (at 132.08 101.6) (diameter 0) (color 0 0 0 0) (uuid "0e2f298e-33b7-41e6-ac30-7dc0ed35b373"))
-(wire (pts (xy 91.44 114.3) (xy 111.76 114.3)) (stroke (width 0) (type default)) (uuid "b38ab7e1-089d-4e06-b1d0-121fe61821e0"))
-(wire (pts (xy 111.76 114.3) (xy 132.08 114.3)) (stroke (width 0) (type default)) (uuid "d6ac73da-8af7-46e6-84ae-1dd3b25b437d"))
-(junction (at 111.76 114.3) (diameter 0) (color 0 0 0 0) (uuid "43863933-f2f2-41fd-abae-cc2a4999055c"))
-(symbol (lib_id "power:GND") (at 91.44 114.3 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "16b06ebf-924e-42d9-93ba-6ee8e8b9d9f4") (property "Reference" "#PWR02" (at 91.44 120.64999999999999 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))(property "Value" "GND" (at 91.44 118.11 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 91.44 114.3 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 91.44 114.3 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "3e422874-19e2-4459-9b31-f8659f5cce94")) (instances (project "stretch_sensor" (path "/d1af529e-29bb-48a0-becb-7a00999bb3f7" (reference "#PWR02") (unit 1)))))
-(label "RAZTEGNAT" (at 139.7 101.6 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "e3d45916-b3cf-426d-a9ea-5eb7df66ded1"))
-(text "Разтегнат с 20%: 63.6 pF" (exclude_from_sim yes) (at 91.44 96.52 0) (effects (font (size 1.778 1.778) (bold yes)) (justify left bottom)) (uuid "be280397-6315-441a-82a5-98f1e87721bf"))
-(text "C6 от схемата" (exclude_from_sim yes) (at 106.7 118.1 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "7237a465-2737-46fd-97e2-cafd2949ca7b"))
-(text "сензор" (exclude_from_sim yes) (at 129.5 118.1 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "d5018cfe-f555-4c2f-88c8-f62defa59047"))
-(symbol (lib_id "Simulation_SPICE:VSIN") (at 50.8 81.28 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7c309fa6-2431-4d42-9571-d010f6560a23") (property "Reference" "V1" (at 55.88 80.01 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "AC 1V" (at 55.88 82.55 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "" (at 50.8 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 50.8 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Sim.Pins" "1=+ 2=-" (at 50.8 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Sim.Params" "dc=0 ampl=1 f=4Meg ac=1" (at 50.8 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Sim.Type" "SIN" (at 50.8 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Sim.Device" "V" (at 50.8 81.28 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "99e7c1cc-2ef0-44b6-be48-75e444a6f096"))(pin "2" (uuid "5c06fb12-1c6a-4866-871d-555d5d8c3ce6")) (instances (project "stretch_sensor" (path "/d1af529e-29bb-48a0-becb-7a00999bb3f7" (reference "V1") (unit 1)))))
-(wire (pts (xy 50.8 60.96) (xy 50.8 71.12)) (stroke (width 0) (type default)) (uuid "6ec2044f-b1c6-42ea-8131-4ae35b32fae8"))
-(wire (pts (xy 50.8 71.12) (xy 50.8 76.2)) (stroke (width 0) (type default)) (uuid "534898fc-c0b0-4059-9509-648f56ec6d5f"))
-(wire (pts (xy 50.8 86.36) (xy 50.8 93.98)) (stroke (width 0) (type default)) (uuid "2450701e-417f-40ec-a2f1-463a73b204af"))
-(symbol (lib_id "power:GND") (at 50.8 93.98 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "3bb7253a-d53d-4d7f-b30b-c6593d4be358") (property "Reference" "#PWR03" (at 50.8 100.33 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))(property "Value" "GND" (at 50.8 97.79 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 50.8 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 50.8 93.98 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "f7d3eafb-f6be-4095-b0a3-e8221077c927")) (instances (project "stretch_sensor" (path "/d1af529e-29bb-48a0-becb-7a00999bb3f7" (reference "#PWR03") (unit 1)))))
-(wire (pts (xy 50.8 71.12) (xy 63.5 71.12)) (stroke (width 0) (type default)) (uuid "5c31c6f9-31e5-4efe-b453-bbed72d16667"))
-(wire (pts (xy 63.5 71.12) (xy 63.5 101.6)) (stroke (width 0) (type default)) (uuid "bb51f60a-9682-4f93-ad47-15961b874c11"))
-(junction (at 50.8 71.12) (diameter 0) (color 0 0 0 0) (uuid "dd16526d-78a8-4885-90ba-618bf5c1a6c7"))
-(text ".ac lin 2000 3.5Meg 4.4Meg" (exclude_from_sim no) (at 50.8 137.16 0) (effects (font (size 1.778 1.778)) (justify left bottom)) (uuid "9e2287ac-042f-4a14-ad95-181b6be37505"))
-(text "STRUNA – резонанс на сензора за разтягане" (exclude_from_sim yes) (at 50.8 43.18 0) (effects (font (size 2.54 2.54) (bold yes)) (justify left bottom)) (uuid "736e8dbd-f1ae-45c3-84d7-1473942f0341"))
-(text "V1 минава през честоти от 3.5 до 4.4 MHz. R = 22k е връзката към източника." (exclude_from_sim yes) (at 50.8 143.51 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "8b45e534-47ea-4b18-a111-4b1d055f7cb6")) (sheet_instances (path "/" (page "1"))) (embedded_fonts no))
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 50.8 93.98 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3bb7253a-d53d-4d7f-b30b-c6593d4be358")
+		(property "Reference" "#PWR03"
+			(at 50.8 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 50.8 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 50.8 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 50.8 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f7d3eafb-f6be-4095-b0a3-e8221077c927")
+		)
+		(instances
+			(project "stretch_sensor"
+				(path "/d1af529e-29bb-48a0-becb-7a00999bb3f7"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 132.08 107.95 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "41977f12-5212-449b-b9f2-948d37615689")
+		(property "Reference" "C4"
+			(at 134.62 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "63.6p"
+			(at 134.62 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 132.08 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "00fe017d-d739-4127-b8bf-6be7b9eb284d")
+		)
+		(pin "2"
+			(uuid "56ffc965-b1ab-472f-8925-af86d91c8cb2")
+		)
+		(instances
+			(project "stretch_sensor"
+				(path "/d1af529e-29bb-48a0-becb-7a00999bb3f7"
+					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:L")
+		(at 91.44 107.95 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6734a5fd-dc12-44a0-a439-7277a0c5c74e")
+		(property "Reference" "L2"
+			(at 93.98 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "18u"
+			(at 93.98 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 91.44 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 91.44 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d9ab337c-a1e6-4009-8633-e0f319ff76dd")
+		)
+		(pin "2"
+			(uuid "42a7a218-66ae-4033-a915-879a655fe67f")
+		)
+		(instances
+			(project "stretch_sensor"
+				(path "/d1af529e-29bb-48a0-becb-7a00999bb3f7"
+					(reference "L2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Simulation_SPICE:VSIN")
+		(at 50.8 81.28 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7c309fa6-2431-4d42-9571-d010f6560a23")
+		(property "Reference" "V1"
+			(at 55.88 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "AC 1V"
+			(at 55.88 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 50.8 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 50.8 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=+ 2=-"
+			(at 50.8 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Params" "dc=0 ampl=1 f=4Meg ac=1"
+			(at 50.8 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Type" "SIN"
+			(at 50.8 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "V"
+			(at 50.8 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "99e7c1cc-2ef0-44b6-be48-75e444a6f096")
+		)
+		(pin "2"
+			(uuid "5c06fb12-1c6a-4866-871d-555d5d8c3ce6")
+		)
+		(instances
+			(project "stretch_sensor"
+				(path "/d1af529e-29bb-48a0-becb-7a00999bb3f7"
+					(reference "V1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 111.76 67.31 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7f651b60-c245-4319-9f70-82a6f62b8022")
+		(property "Reference" "C1"
+			(at 114.3 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "33p"
+			(at 114.3 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 111.76 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 111.76 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c09dba84-fe30-4cfa-8699-d858a334ac2c")
+		)
+		(pin "2"
+			(uuid "f652c444-1efd-4848-a993-9670e072a161")
+		)
+		(instances
+			(project "stretch_sensor"
+				(path "/d1af529e-29bb-48a0-becb-7a00999bb3f7"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:L")
+		(at 91.44 67.31 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "95877817-fd50-4415-8b33-4df8776e1e63")
+		(property "Reference" "L1"
+			(at 93.98 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "18u"
+			(at 93.98 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 91.44 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 91.44 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1e1642e7-7c6e-4ee5-b6c4-bb3a1533d816")
+		)
+		(pin "2"
+			(uuid "1ad01155-11c3-47e2-88f0-cfdf7220227c")
+		)
+		(instances
+			(project "stretch_sensor"
+				(path "/d1af529e-29bb-48a0-becb-7a00999bb3f7"
+					(reference "L1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 91.44 73.66 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9dd64fba-7c52-4f83-92d1-c78c4749fac0")
+		(property "Reference" "#PWR01"
+			(at 91.44 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 91.44 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 91.44 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 91.44 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d725469c-108a-4910-b29c-796ae4840950")
+		)
+		(instances
+			(project "stretch_sensor"
+				(path "/d1af529e-29bb-48a0-becb-7a00999bb3f7"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 73.66 101.6 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e5da0af7-5638-4eff-b402-9708a779b93e")
+		(property "Reference" "R2"
+			(at 73.66 96.52 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22k"
+			(at 73.66 99.06 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 73.66 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 73.66 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ce498dfd-8f2f-4374-a491-096b14284e4f")
+		)
+		(pin "2"
+			(uuid "f04f06d5-3ec5-48cd-85a2-8656d8a5e31c")
+		)
+		(instances
+			(project "stretch_sensor"
+				(path "/d1af529e-29bb-48a0-becb-7a00999bb3f7"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 73.66 60.96 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e857361b-5c66-4997-9c2e-abfef547db4d")
+		(property "Reference" "R1"
+			(at 73.66 55.88 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22k"
+			(at 73.66 58.42 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 73.66 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 73.66 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a5c5cac9-bef7-4392-89aa-8c7db046f9e7")
+		)
+		(pin "2"
+			(uuid "11b483e9-7466-40f0-b2d1-a819e7197746")
+		)
+		(instances
+			(project "stretch_sensor"
+				(path "/d1af529e-29bb-48a0-becb-7a00999bb3f7"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 132.08 67.31 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f4d40641-a810-43e3-a7ef-0dbbdfe602f1")
+		(property "Reference" "C2"
+			(at 134.62 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "53p"
+			(at 134.62 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 132.08 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "33160361-0ee2-4dc9-bcd6-a01ea8eaa027")
+		)
+		(pin "2"
+			(uuid "822b1461-d11a-437d-b471-e274cb1f798e")
+		)
+		(instances
+			(project "stretch_sensor"
+				(path "/d1af529e-29bb-48a0-becb-7a00999bb3f7"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
