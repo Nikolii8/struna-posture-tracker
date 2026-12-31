@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>STRUNA: изправи се като струна</title>
+  <meta name="description" content="STRUNA е носимо устройство, което следи стойката и подсеща с лека вибрация. Проект на Никол Иванова, ТУЕС.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400;500;600;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Към съдържанието</a>
+
+  <!-- Stage: lines and silhouette (2D) below, the 3D spine on top -->
+  <div class="stage" aria-hidden="true">
+    <canvas id="lines"></canvas>
+    <canvas id="spine"></canvas>
+    <div class="tag" id="tag-upper" data-i18n="tag.upper">Сензор горе на гърба</div>
+    <div class="tag" id="tag-stretch" data-i18n="tag.stretch">Сензор за разтягане</div>
+    <div class="tag" id="tag-lower" data-i18n="tag.lower">Сензор на кръста</div>
+    <div class="tag tag-part" id="tag-part"></div>
+    <div class="wordmark" id="wordmark">STRUNA</div>
+  </div>
+
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="STRUNA">
+      <img src="assets/logo.png" alt="" width="208" height="256">
+    </a>
+    <nav aria-label="Основна навигация" data-i18n-label="nav.label">
+      <a href="#problem" data-i18n="nav.problem">Проблемът</a>
+      <a href="#how" data-i18n="nav.how">Как работи</a>
+      <a href="#inside" data-i18n="nav.inside">Вътре</a>
+      <a href="#about" data-i18n="nav.about">За мен</a>
+      <a href="#contact" data-i18n="nav.contact">Контакт</a>
+    </nav>
+    <button class="lang" id="lang" type="button" lang="en" aria-label="Switch to English">EN</button>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap">
+        <h1>
+          <span class="line"><span data-i18n="hero.l1">Изправи се</span></span>
+          <span class="line"><span data-i18n="hero.l2">като струна</span></span>
+        </h1>
+        <p class="lead" data-i18n="hero.lead">STRUNA е носимо устройство, което следи стойката ти и те подсеща с лека вибрация, когато се прегърбиш.</p>
+        <div class="hero-foot">
+          <a class="btn" href="#how" data-i18n="hero.cta">Виж как работи</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="pin" id="problem" style="--len: 280">
+      <div class="sticky">
+        <div class="wrap">
+          <h2 class="rise" data-i18n="problem.title">Прегърбваме се, без да усетим</h2>
+          <p class="words" id="words" data-i18n="problem.text">Часове пред компютъра, с телефона в ръка, над учебниците. Гърбът се навежда напред, раменете тръгват след него. Става толкова бавно, че рядко го забелязваме навреме.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="pin" id="how" style="--len: 460">
+      <div class="sticky">
+        <div class="wrap">
+          <h2 class="rise" data-i18n="how.title">Как работи</h2>
+          <ol class="seq seq-steps" data-seq="how">
+            <li>
+              <h3><button type="button"><span class="n">1</span><span data-i18n="how.1t">Усеща</span></button></h3>
+              <div class="body"><p data-i18n="how.1d">Един сензор горе на гърба и един на кръста следят наклона на тялото. Сензорът за разтягане следи раменете.</p></div>
+            </li>
+            <li>
+              <h3><button type="button"><span class="n">2</span><span data-i18n="how.2t">Разпознава</span></button></h3>
+              <div class="body"><p data-i18n="how.2d">Устройството сравнява стойката ти с твоята собствена изправена стойка. Обикновеното навеждане не се брои за грешка.</p></div>
+            </li>
+            <li>
+              <h3><button type="button"><span class="n">3</span><span data-i18n="how.3t">Подсеща</span></button></h3>
+              <div class="body"><p data-i18n="how.3d">Ако останеш в прегърбена стойка по-дълго, усещаш лека вибрация. Изправяш се и продължаваш.</p></div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="pin" id="inside" style="--len: 620">
+      <div class="sticky">
+        <div class="wrap">
+          <h2 class="rise" data-i18n="inside.title">Какво има вътре</h2>
+          <ul class="seq seq-parts" data-seq="inside">
+            <li data-part="LSM6DSV16X">
+              <h3><button type="button"><span data-i18n="inside.1t">Сензор горе на гърба</span></button></h3>
+              <div class="body"><p data-i18n="inside.1d">Измерва движението и наклона между лопатките.</p></div>
+            </li>
+            <li data-part="FDC2214">
+              <h3><button type="button"><span data-i18n="inside.2t">Сензор за разтягане</span></button></h3>
+              <div class="body"><p data-i18n="inside.2d">Разтяга се, когато раменете тръгнат напред, и чипът отчита промяната.</p></div>
+            </li>
+            <li data-part="nRF52840">
+              <h3><button type="button"><span data-i18n="inside.3t">Процесор с Bluetooth</span></button></h3>
+              <div class="body"><p data-i18n="inside.3d">Обработва данните от сензорите и ги изпраща към телефона.</p></div>
+            </li>
+            <li data-part="W25Q512">
+              <h3><button type="button"><span data-i18n="inside.4t">Памет</span></button></h3>
+              <div class="body"><p data-i18n="inside.4d">Пази данните, когато телефонът не е наблизо.</p></div>
+            </li>
+            <li data-part="DRV2605L + LRA">
+              <h3><button type="button"><span data-i18n="inside.5t">Вибрация</span></button></h3>
+              <div class="body"><p data-i18n="inside.5d">Малък мотор, който те подсеща с лека вибрация.</p></div>
+            </li>
+            <li data-part="Li-Po + USB-C">
+              <h3><button type="button"><span data-i18n="inside.6t">Батерия</span></button></h3>
+              <div class="body"><p data-i18n="inside.6d">Зарежда се през USB-C.</p></div>
+            </li>
+            <li data-part="LSM6DSV16X">
+              <h3><button type="button"><span data-i18n="inside.7t">Сензор на кръста</span></button></h3>
+              <div class="body"><p data-i18n="inside.7d">Дава втората точка, спрямо която се вижда извивката на гърба.</p></div>
+            </li>
+          </ul>
+          <p class="note" data-i18n="inside.note">Схематична илюстрация, а не изглед на готов продукт.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="wrap">
+        <h2 class="rise" data-i18n="about.title">За мен</h2>
+        <p class="big rise" data-i18n="about.p1">Казвам се Никол Иванова и съм ученичка в ТУЕС. STRUNA е моят проект.</p>
+        <p class="rise" data-i18n="about.p2">Работата по него обхваща електрониката, фърмуера, корпуса и мобилното приложение.</p>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <h2 class="rise" data-i18n="contact.title">Пиши ми</h2>
+        <p class="lead rise" data-i18n="contact.text">Имаш въпрос, идея или съвет за проекта? Ще се радвам да го чуя.</p>
+        <ul class="links rise" id="links"></ul>
+      </div>
+      <footer class="wrap">
+        <p data-i18n="foot.med">STRUNA не е медицинско изделие. Помага за изграждане на навик, не лекува и не коригира гърба.</p>
+        <p>© 2026 <span data-i18n="foot.name">Никол Иванова</span></p>
+      </footer>
+    </section>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/scene.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
